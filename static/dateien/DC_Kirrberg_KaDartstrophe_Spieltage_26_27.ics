@@ -1,0 +1,162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DC Kirrberg e.V.//Spieltage 2026-2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DC Kirrberg KaDartstrophe – Spieltage 2026/2027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:76a81e320b78a58c0edb3075@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260920T130000Z
+SUMMARY:DC Thats Life 5 – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 1\nAuswärtssp
+ iel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc0c9ad999b9e605e82ccec@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261101T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – SV Neunkirchen 3
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 2\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:604ce27905747b09d32f7b00@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261122T140000Z
+SUMMARY:DC Doppel Bull e.V. – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 3\nAuswärtssp
+ iel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b02019001bfbfa8b49b9aa3b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261129T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – Fear of the Darts 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d94eb882c4dbe1ebe742cfc@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261205T140000Z
+SUMMARY:DC Ruhig Blut Oberlinxweiler – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 5\nAuswärtssp
+ iel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:185043d02dc3dfa681cb1daa@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270110T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thats Life 1.1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ac69345d72ccef5717c533bc@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270124T140000Z
+SUMMARY:DC Thaler Eck – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 7\nAuswärtssp
+ iel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9356d3082b6b1740eea1be7f@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270131T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thats Life 5
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 8\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8dcad8ab07b2df7cd3a486@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270214T140000Z
+SUMMARY:SV Neunkirchen 3 – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 9\nAuswärtssp
+ iel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:16001ddc9e1ce579621b95af@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270321T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Doppel Bull e.V.
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 10\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7474e3e0895cb219f318b7ff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270410T130000Z
+SUMMARY:Fear of the Darts 1 – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 11\nAuswärtss
+ piel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d7c063b6792d8e83f6d68eb0@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270418T130000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Ruhig Blut Oberlinxweiler
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:52f675cbb89f10b47dbbb136@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T130000Z
+SUMMARY:DC Thats Life 1.1 – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 13\nAuswärtss
+ piel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6c91118e483e48c577825b58@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270627T130000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

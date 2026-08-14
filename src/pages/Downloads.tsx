@@ -19,14 +19,15 @@ const dokumenteLinks: QuickLink[] = [
 ];
 
 const kalenderLinks: QuickLink[] = [
-  { icon: "📅", label: "ALLE Teams – Spielplan 2025/2026.ics", href: "/dateien/DC_Kirrberg_ALLE_Teams_Spielplan_2025_2026.ics", external: true },
-  { icon: "🏠📅", label: "ALLE Teams – Heimspiele 2025/2026.ics", href: "/dateien/DC_Kirrberg_ALLE_Teams_HEIMSPIELE_2025_2026.ics", external: true },
-  { icon: "1️⃣", label: "DC Kirrberg 1 – Spielplan 2025/2026.ics", href: "/dateien/DC_Kirrberg_1_Spielplan_2025_2026.ics", external: true },
-  { icon: "2️⃣", label: "DC Kirrberg 2 – Spielplan 2025/2026.ics", href: "/dateien/DC_Kirrberg_2_Spielplan_2025_2026.ics", external: true },
-  { icon: "3️⃣", label: "DC Kirrberg 3 – Spielplan 2025/2026.ics", href: "/dateien/DC_Kirrberg_3_Spielplan_2025_2026.ics", external: true },
-  { icon: "⚔️", label: "DCK Warriors – Spielplan 2025/2026.ics", href: "/dateien/DCK_Warriors_Spielplan_2025_2026.ics", external: true },
-  { icon: "🖤", label: "DCK Blackout – Spielplan 2025/2026.ics", href: "/dateien/DCK_Blackout_Spielplan_2025_2026.ics", external: true },
-  { icon: "👑", label: "DCK Steelsisters – Spielplan 2025/2026.ics", href: "/dateien/DCK_Steelsisters_Spielplan_2025_2026.ics", external: true },
+  { icon: "📅", label: "ALLE Teams – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Spieltage_26_27_Alle_Termine.ics", external: true },
+  { icon: "🏠📅", label: "ALLE Teams – Heimspiele 2026/2027.ics", href: "/dateien/DC_Kirrberg_Spieltage_26_27_Nur_Heimspiele.ics", external: true },
+  { icon: "1️⃣", label: "DC Kirrberg 1 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_1_Spieltage_26_27.ics", external: true },
+  { icon: "2️⃣", label: "DC Kirrberg 2 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_2_Spieltage_26_27.ics", external: true },
+  { icon: "3️⃣", label: "DC Kirrberg 3 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_3_Spieltage_26_27.ics", external: true },
+  { icon: "⚔️", label: "DCK Warriors – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Warriors_Spieltage_26_27.ics", external: true },
+  { icon: "🖤", label: "DCK Blackout – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Blackout_Spieltage_26_27.ics", external: true },
+  { icon: "👑", label: "DCK Steelsisters – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Steel_Sisters_Spieltage_26_27.ics", external: true },
+  { icon: "🎯", label: "DCK KaDartstrophe – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_KaDartstrophe_Spieltage_26_27.ics", external: true },
 ];
 
 function QuickLinksGrid({ links }: { links: QuickLink[] }) {
