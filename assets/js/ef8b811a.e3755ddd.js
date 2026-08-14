@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdckirrberg||=[]).push([[8947],{6600(e){e.exports=JSON.parse('{"authors":[{"name":"DC Kirrberg e.V.","title":"Die Sterne vom Tussberch","imageURL":"/img/logo.svg","key":"dckirrberg","page":null,"count":12}]}')}}]);

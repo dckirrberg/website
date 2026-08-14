@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdckirrberg||=[]).push([[4039],{5771(a){a.exports=JSON.parse('{"tag":{"label":"Aufsteiger","permalink":"/blog/tags/aufsteiger","allTagsPath":"/blog/tags","count":1,"unlisted":false},"listMetadata":{"permalink":"/blog/tags/aufsteiger","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

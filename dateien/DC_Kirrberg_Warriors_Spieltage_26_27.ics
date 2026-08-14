@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DC Kirrberg e.V.//Spieltage 2026-2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DC Kirrberg Warriors – Spieltage 2026/2027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:10a4bb7a958274311db68863@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260919T130000Z
+SUMMARY:DC Kirrberg Warriors – DJK Roden e.V. Abt. Dart 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c358e7287a9c87f6aeba7594@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261031T140000Z
+SUMMARY:DC Hasborn 2 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 2\nAuswärtssp
+ iel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bebcd14b06c11755d4172d2d@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261114T140000Z
+SUMMARY:DC Thats Life Jugend – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 3\nAuswärtssp
+ iel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6e0637e61b2ae483b43dff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261121T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Checknix 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7a3671bdb8b5f470b49987ff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261129T140000Z
+SUMMARY:DC Steel Dragons 2 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 5\nAuswärtssp
+ iel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b60d282450381a2a2beed3ff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261205T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Stones 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:305658d3bbb5f1a37a7bc77d@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261212T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Kümmelpally 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:35179c5a645c4f89086c84f3@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270109T140000Z
+SUMMARY:DC Mental Breakdown – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 8\nAuswärtssp
+ iel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8907e6a1bb37cb9cdcad00c4@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DC Kirrberg Warriors – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 9\nDC Kirrberg
+  Warriors ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01e5cda066f0b3a3357bfb26@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270130T140000Z
+SUMMARY:DJK Roden e.V. Abt. Dart 1 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 10\nAuswärtss
+ piel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:88385f6575ec1bc452c04f9c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270213T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Hasborn 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:62c770711c308f399eecfcd7@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270227T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Thats Life Jugend
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:95057bf6369e033bf8bd6d4b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270320T140000Z
+SUMMARY:DC Checknix 2 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 13\nAuswärtss
+ piel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d2c1bb74ccad91141a7ed263@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270410T130000Z
+SUMMARY:DC Kirrberg Warriors – DC Steel Dragons 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:066a5e3f6985c4f80bba871a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270418T130000Z
+SUMMARY:DC Stones 1 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 15\nAuswärtss
+ piel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:41d50c9a69d1b7191f3dc5fd@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270523T130000Z
+SUMMARY:DC Kümmelpally 2 – DC Kirrberg Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 16\nAuswärtss
+ piel von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f3056c7f8d801f39f3c97184@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270529T130000Z
+SUMMARY:DC Kirrberg Warriors – DC Mental Breakdown
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad6838eddc5664a1b97cd80@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:DC Kirrberg Warriors – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 18\nDC Kirrber
+ g Warriors ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

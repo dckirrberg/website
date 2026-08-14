@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdckirrberg||=[]).push([[1948],{7229(a){a.exports=JSON.parse('{"tag":{"label":"MV","permalink":"/blog/tags/mv","allTagsPath":"/blog/tags","count":1,"unlisted":false},"listMetadata":{"permalink":"/blog/tags/mv","page":1,"postsPerPage":10,"totalPages":1,"totalCount":1,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

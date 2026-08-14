@@ -1,0 +1,613 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DC Kirrberg e.V.//Spieltage 2026-2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DC Kirrberg Spieltage 26/27 – Heimspiele
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:03765a54a0d775aa5bf9fe14@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260919T130000Z
+SUMMARY:DC Kirrberg 3 – DC Checknix 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10a4bb7a958274311db68863@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260919T130000Z
+SUMMARY:DC Kirrberg Warriors – DJK Roden e.V. Abt. Dart 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6dcc5c8247e165627110d75a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260920T130000Z
+SUMMARY:DC Kirrberg 2 – DC Just The Best 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5f86d15e219aae573f8dd71c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260920T130000Z
+SUMMARY:DC Kirrberg Blackout – Fear of the Dart 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:69b36ead93fec4dc905058c8@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261101T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Steel Dragons 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 2\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:48005e71e46fff751be399c0@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261101T140000Z
+SUMMARY:DC Kirrberg 1 – DC Fighters
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 2\nHeimspiel von
+  DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc0c9ad999b9e605e82ccec@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261101T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – SV Neunkirchen 3
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 2\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:78be8022e31c0b115620fd87@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261115T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Goldener Stiefel
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 3\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:25f0fe220eb3ecf8f60b034a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261115T140000Z
+SUMMARY:DC Kirrberg 1 – DC Fishermen & Friends 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 3\nHeimspiel von
+  DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2b3904e123b5912aaae24e14@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261121T140000Z
+SUMMARY:DC Kirrberg 3 – Dartfreunde Nulllinger
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6e0637e61b2ae483b43dff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261121T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Checknix 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1d79bd6c55943d0308b24307@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261122T140000Z
+SUMMARY:DC Kirrberg 2 – SV Neunkirchen 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4f957c3cd12d661d767b9b81@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261122T140000Z
+SUMMARY:DC Kirrberg Blackout – TV DC Steelers
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:843eefde33263af2b72a812d@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261129T140000Z
+SUMMARY:DC Kirrberg 1 – DSV Turbo Roden 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 5\nHeimspiel von
+  DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b02019001bfbfa8b49b9aa3b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261129T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – Fear of the Darts 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5d4743268b525ff60ccefa8e@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261205T140000Z
+SUMMARY:DC Kirrberg 3 – DC Hasborn 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b60d282450381a2a2beed3ff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261205T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Stones 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:372e2fb81ec8b815aec9f1bb@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261206T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Brückenschänke
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4f908d68a8e3b233b25e695c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261206T140000Z
+SUMMARY:DC Kirrberg 2 – DC Beasten
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e27316fd377044c9bcde7dbe@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261206T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Burbach 22 Asbach Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4520a26ce9e9e5385333661@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261212T140000Z
+SUMMARY:DC Kirrberg 3 – DC Bliestal 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:305658d3bbb5f1a37a7bc77d@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261212T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Kümmelpally 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fdc3c04c0d303ea4fbd2d1d7@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261213T140000Z
+SUMMARY:DC Kirrberg 2 – DC Waldeck
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:01b567307b04af6e5ab504af@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261213T140000Z
+SUMMARY:DC Kirrberg Blackout – TUS Mainzweiler Darts
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a9f08ff758c952b8d92e3c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270110T140000Z
+SUMMARY:DC Kirrberg 1 – DC Ladis Eck 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 8\nHeimspiel von
+  DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:185043d02dc3dfa681cb1daa@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270110T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thats Life 1.1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:de92fd00ba25cb5e30c4ab5d@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270123T140000Z
+SUMMARY:DC Kirrberg 3 – DC Los Locos 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 9\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:505bd0f00e719bd8794c6a52@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270131T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Bassbanausen
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 10\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:92146f4fef120410e0839865@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270131T140000Z
+SUMMARY:DC Kirrberg 1 – DC Flaming Star 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 10\nHeimspiel vo
+ n DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9356d3082b6b1740eea1be7f@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270131T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thats Life 5
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 8\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a9eabbcba9a6b5625e7831f1@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270213T140000Z
+SUMMARY:DC Kirrberg 3 – Strohhut Dartsbande 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:88385f6575ec1bc452c04f9c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270213T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Hasborn 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:47f0c5ebd41580e52bd48a92@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270214T140000Z
+SUMMARY:DC Kirrberg 2 – DC Ladis Eck 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:be70bb9350a03345b08ec62f@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270214T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Beasten 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fa021215c27e78658eebf583@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270227T140000Z
+SUMMARY:DC Kirrberg 3 – DC Thats Life 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:62c770711c308f399eecfcd7@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270227T140000Z
+SUMMARY:DC Kirrberg Warriors – DC Thats Life Jugend
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd8b0c8b9aad919a513668e@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270228T140000Z
+SUMMARY:DC Kirrberg 2 – Mystic Flights 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ee1013eed6b2f8d933a59fb5@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270228T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Kümmelpally 3
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a45e4f25f3ee5910f6b88198@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270321T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DJK Münchwies Darts 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 13\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1b507456e54642f3a4c5dcf3@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270321T140000Z
+SUMMARY:DC Kirrberg 1 – SV Neunkirchen 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 13\nHeimspiel vo
+ n DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:16001ddc9e1ce579621b95af@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270321T140000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Doppel Bull e.V.
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 10\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f28730405824f79f3eee7fff@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270410T130000Z
+SUMMARY:DC Kirrberg 3 – DC Kümmelpally 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d2c1bb74ccad91141a7ed263@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270410T130000Z
+SUMMARY:DC Kirrberg Warriors – DC Steel Dragons 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8e93fa507b4afe4ff4cf56@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270411T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Burbach 22 Tigers
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cc4d38670493bd3ad4fcc7dc@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270411T130000Z
+SUMMARY:DC Kirrberg 2 – Flying Guschdcha 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:596590fa753e728e9dcd8cf6@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270411T130000Z
+SUMMARY:DC Kirrberg Blackout – DSV Turbo Roden 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10f4ee70e18696368d67a7ac@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270418T130000Z
+SUMMARY:DC Kirrberg 1 – DC Los Locos 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 15\nHeimspiel vo
+ n DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:d7c063b6792d8e83f6d68eb0@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270418T130000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Ruhig Blut Oberlinxweiler
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:13d8ed7db57d5972c2156f0b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270523T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – Turnverein St. Ingbert
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 16\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:03bb198d6f971bb1c58e594a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270523T130000Z
+SUMMARY:DC Kirrberg 1 – DC Thats Life 1
+DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 16\nHeimspiel vo
+ n DC Kirrberg 1
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f3056c7f8d801f39f3c97184@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270529T130000Z
+SUMMARY:DC Kirrberg Warriors – DC Mental Breakdown
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Warriors
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb9e3a706838e8cfceafa5d1@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – Flying Guschdcha 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:51d311be14ee0a8753e668ca@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T130000Z
+SUMMARY:DC Kirrberg 2 – DC Bischmisheim 1
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 2\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg 2
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 2
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:74823a84f1358b9b6a54609a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T130000Z
+SUMMARY:DC Kirrberg Blackout – DC Streufeuer GmbH
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6c91118e483e48c577825b58@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270627T130000Z
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR

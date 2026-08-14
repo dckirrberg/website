@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DC Kirrberg e.V.//Spieltage 2026-2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DC Kirrberg Steel Sisters – Spieltage 2026/2027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:d55aad4f3c8eb7ed4039a024@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260919T130000Z
+SUMMARY:DC Bassbanausen – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 1\nAuswärtssp
+ iel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:69b36ead93fec4dc905058c8@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261101T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Steel Dragons 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 2\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:78be8022e31c0b115620fd87@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261115T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Goldener Stiefel
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 3\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfe9354d814a610c6d5a24c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261121T140000Z
+SUMMARY:DJK Münchwies Darts 1 – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 4\nAuswärtssp
+ iel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98dfd5264538a7945cac00ab@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261129T140000Z
+SUMMARY:DC Burbach 22 Tigers – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 5\nAuswärtssp
+ iel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:372e2fb81ec8b815aec9f1bb@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261206T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Brückenschänke
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7aaa4d09c47d5bde2c7d31@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261212T140000Z
+SUMMARY:Turnverein St. Ingbert – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 7\nAuswärtssp
+ iel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dd1ed6cb1d93f9aa43107ecc@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270109T140000Z
+SUMMARY:Flying Guschdcha 2 – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 8\nAuswärtssp
+ iel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:439662a11c9a2134acee0a57@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DC Kirrberg Steel Sisters – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 9\nDC Kirrberg
+  Steel Sisters ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:505bd0f00e719bd8794c6a52@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270131T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Bassbanausen
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 10\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5ba7f61f02fcda960aea6363@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270214T140000Z
+SUMMARY:DC Steel Dragons 1 – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 11\nAuswärtss
+ piel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ff193f6291f6f97b21b575de@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270227T140000Z
+SUMMARY:DC Goldener Stiefel – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 12\nAuswärtss
+ piel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a45e4f25f3ee5910f6b88198@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270321T110000Z
+SUMMARY:DC Kirrberg Steel Sisters – DJK Münchwies Darts 1
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 13\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8e93fa507b4afe4ff4cf56@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270411T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – DC Burbach 22 Tigers
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3c032f878141a6bcf0635d3c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270417T130000Z
+SUMMARY:DC Brückenschänke – DC Kirrberg Steel Sisters
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 15\nAuswärtss
+ piel von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:13d8ed7db57d5972c2156f0b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270523T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – Turnverein St. Ingbert
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 16\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:bb9e3a706838e8cfceafa5d1@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T100000Z
+SUMMARY:DC Kirrberg Steel Sisters – Flying Guschdcha 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Steel Sisters
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:15302fb7b3e3ad8680189b1f@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:DC Kirrberg Steel Sisters – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 18\nDC Kirrber
+ g Steel Sisters ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

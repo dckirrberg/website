@@ -1,0 +1,208 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DC Kirrberg e.V.//Spieltage 2026-2027//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DC Kirrberg Blackout – Spieltage 2026/2027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:5f86d15e219aae573f8dd71c@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20260920T130000Z
+SUMMARY:DC Kirrberg Blackout – Fear of the Dart 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 1\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f4f36bdacbad150676ba02d7@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261031T140000Z
+SUMMARY:DC Beasten 2 – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 2\nAuswärtssp
+ iel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6c7592a193fe9bc561ee1a47@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261114T140000Z
+SUMMARY:DC Kümmelpally 3 – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 3\nAuswärtssp
+ iel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4f957c3cd12d661d767b9b81@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261122T140000Z
+SUMMARY:DC Kirrberg Blackout – TV DC Steelers
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 4\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:35050a27748145938fdba08a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261128T160000Z
+SUMMARY:DSV Turbo Roden 2 – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 5\nAuswärtssp
+ iel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e27316fd377044c9bcde7dbe@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261206T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Burbach 22 Asbach Warriors
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 6\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:01b567307b04af6e5ab504af@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20261213T140000Z
+SUMMARY:DC Kirrberg Blackout – TUS Mainzweiler Darts
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a94d15afe72282c503450376@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270109T140000Z
+SUMMARY:DC Streufeuer GmbH – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 8\nAuswärtssp
+ iel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:160b647a7bf5e6aaa5b65d63@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:DC Kirrberg Blackout – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 9\nDC Kirrberg
+  Blackout ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b288dbd9d6076af442be6ca@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270130T140000Z
+SUMMARY:Fear of the Dart 2 – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 10\nAuswärtss
+ piel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:be70bb9350a03345b08ec62f@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270214T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Beasten 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 11\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ee1013eed6b2f8d933a59fb5@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270228T140000Z
+SUMMARY:DC Kirrberg Blackout – DC Kümmelpally 3
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 12\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8d164a47bdbef95be7b3b01b@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270320T140000Z
+SUMMARY:TV DC Steelers – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 13\nAuswärtss
+ piel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:596590fa753e728e9dcd8cf6@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270411T130000Z
+SUMMARY:DC Kirrberg Blackout – DSV Turbo Roden 2
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 14\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8f82c903b1346a08a102d1e4@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270418T130000Z
+SUMMARY:DC Burbach 22 Asbach Warriors – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 15\nAuswärtss
+ piel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:204e4a6870cc163374ddf2c1@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270523T130000Z
+SUMMARY:TUS Mainzweiler Darts – DC Kirrberg Blackout
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 16\nAuswärtss
+ piel von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:74823a84f1358b9b6a54609a@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART:20270530T130000Z
+SUMMARY:DC Kirrberg Blackout – DC Streufeuer GmbH
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 17\nHeimspiel 
+ von DC Kirrberg Blackout
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2aa9d05c89c4eea6e7bc43@dckirrberg.de
+DTSTAMP:20260802T181854Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:DC Kirrberg Blackout – SPIELFREI
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 18\nDC Kirrber
+ g Blackout ist spielfrei.
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout,Spielfrei
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
