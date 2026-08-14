@@ -1,8 +1,10 @@
 // @ts-check
 // Note: type annotations allow type checking and IDEs autocompletion
 
-const lightCodeTheme = require("prism-react-renderer/themes/github");
-const darkCodeTheme = require("prism-react-renderer/themes/dracula");
+const { themes } = require("prism-react-renderer");
+
+const lightCodeTheme = themes.github;
+const darkCodeTheme = themes.dracula;
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -11,7 +13,11 @@ const config = {
   url: "https://dckirrberg.de",
   baseUrl: "/",
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
+  markdown: {
+  hooks: {
+    onBrokenMarkdownLinks: "warn",
+  },
+},
   favicon: "img/favicon.ico",
   organizationName: "dckirrberg", // Usually your GitHub org/user name.
   projectName: "website", // Usually your repo name.
@@ -105,7 +111,7 @@ const config = {
             items: [
               {
                 label: "Impressum",
-                to: "/docs/Impressum",
+                to: "/docs/impressum",
               },
             ],
           },

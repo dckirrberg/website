@@ -1,15 +1,13 @@
 {
-  // This file is not used in compilation. It is here just for a nice editor experience.
-  "extends": "@tsconfig/docusaurus/tsconfig.json",
+  "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
     "resolveJsonModule": true,
     "esModuleInterop": true,
-    "jsx": "react",
-    "module": "commonjs",
-    "target": "es5",
     "strict": true,
-    "moduleResolution": "node",
     "skipLibCheck": true
-    
-  }
+  },
+  "include": [
+    "src/**/*",
+    "docusaurus.config.js"
+  ]
 }
