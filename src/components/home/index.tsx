@@ -152,11 +152,11 @@ export function Dates(): JSX.Element {
           <Calendar status={status} fixtures={fixtures} />
         </div>
         <div className={styles.buttons}>
-          <Link className={styles.buttonLight} to="/ergebnisse">
-            Mannschaften und Tabellen
+          <Link className={styles.buttonLight} to="/termine">
+            Alle Termine ansehen
           </Link>
-          <Link className={styles.buttonLine} to="/downloads#kalender">
-            Termine in den eigenen Kalender
+          <Link className={styles.buttonLine} to="/ergebnisse">
+            Mannschaften und Tabellen
           </Link>
         </div>
       </div>
@@ -293,7 +293,7 @@ export function Contact(): JSX.Element {
           <p className={styles.lead}>
             Allgemeine Fragen beantwortet der Vorstand: <a href="mailto:vorstand@dckirrberg.de">vorstand@dckirrberg.de</a>
           </p>
-          <Link className={styles.buttonLight} to="/mitgliedwerden">
+          <Link className={styles.buttonLight} to="/mitgliedwerden" data-join>
             Mitglied werden
           </Link>
         </div>

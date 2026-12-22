@@ -1,9 +1,7 @@
-import React, {useMemo, useState} from 'react';
+import React from 'react';
 import Layout from '@theme/Layout';
-import clsx from 'clsx';
 import {SPIELPLAN_URL, teams} from '../data/teams';
 import {upcoming, useFixtures} from '../data/fixtures';
-import Calendar from '../components/Calendar';
 import TeamPhoto from '../components/TeamPhoto';
 import {Button, Grid, List, PageHero, Section, Tile, ui} from '../components/ui';
 import styles from './Ergebnisse.module.css';
@@ -37,10 +35,8 @@ const quickLinks = [
 ];
 
 export default function Ergebnisse(): JSX.Element {
-  const {status, fixtures} = useFixtures();
-  const [team, setTeam] = useState<string | null>(null);
+  const {fixtures} = useFixtures();
   const next = upcoming(fixtures);
-  const shown = useMemo(() => (team ? fixtures.filter((f) => f.team.short === team) : fixtures), [fixtures, team]);
 
   return (
     <Layout
@@ -50,34 +46,13 @@ export default function Ergebnisse(): JSX.Element {
         image="mannschaften"
         title="Sieben Mannschaften, ein Verein"
         lead="In der Saison 2026/27 spielen wir mit sieben Mannschaften im SADV. Unsere erste Mannschaft tritt in der höchsten saarländischen Liga an, als Meister der letzten beiden Jahre.">
-        <Button href="#spiele">Spieltermine</Button>
+        <Button href="/termine">Spieltermine</Button>
         <Button href="#tabellen" variant="secondary">
           Tabellen
         </Button>
       </PageHero>
 
       <main>
-        <Section id="spiele" title="Alle Spieltermine" intro="Wähle eine Mannschaft, um nur ihre Spiele zu sehen.">
-          <div className={styles.filter} role="group" aria-label="Mannschaft auswählen">
-            {[{short: null, name: 'Alle'}, ...teams].map((t) => (
-              <button
-                key={t.name}
-                type="button"
-                className={clsx(styles.choice, team === t.short && styles.choiceOn)}
-                aria-pressed={team === t.short}
-                onClick={() => setTeam(t.short)}>
-                {t.name.replace('DC Kirrberg ', 'DCK ')}
-              </button>
-            ))}
-          </div>
-          <Calendar key={team ?? 'alle'} status={status} fixtures={shown} />
-          <div className={styles.more}>
-            <Button href="/downloads#kalender" variant="secondary">
-              Termine in den eigenen Kalender
-            </Button>
-          </div>
-        </Section>
-
         <Section tone="red" title="Unsere Mannschaften">
           <Grid cols={4}>
             {teams.map((t) => {

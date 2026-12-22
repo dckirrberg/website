@@ -1,33 +1,3 @@
-/* Auswahl der Mannschaft: alle sichtbar, nichts zum Wischen */
-.filter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.625rem;
-  margin-bottom: 1.5rem;
-}
-
-.choice {
-  min-height: 52px;
-  padding: 0 1.125rem;
-  border: 2px solid rgba(255, 255, 255, 0.55);
-  border-radius: var(--dck-radius-s);
-  background: transparent;
-  color: #fff;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.choice:hover {
-  border-color: #fff;
-}
-
-.choice.choiceOn {
-  border-color: #fff;
-  background: #fff;
-  color: #000;
-}
-
 .more {
   margin-top: 1.75rem;
 }

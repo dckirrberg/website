@@ -1,0 +1,140 @@
+/* Auswahl der Mannschaft: alle sichtbar, nichts zum Wischen */
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  margin-bottom: 1.5rem;
+}
+
+.choice {
+  min-height: 52px;
+  padding: 0 1.125rem;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--dck-radius-s);
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.choice:hover {
+  border-color: #fff;
+}
+
+.choice.choiceOn {
+  border-color: #fff;
+  background: #fff;
+  color: #000;
+}
+
+/* ---------- Liste nach Monaten ---------- */
+
+.month {
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.month summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 72px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.month summary::-webkit-details-marker {
+  display: none;
+}
+
+.month summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.month[open] summary::after {
+  content: '\2212';
+}
+
+.month h3 {
+  margin: 0;
+  font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.25rem);
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr));
+  align-items: start;
+  gap: 0.875rem;
+  margin: 0;
+  padding: 0 0 1.75rem;
+  list-style: none;
+}
+
+.day {
+  padding: 1.125rem 1.25rem 0.375rem;
+  border-radius: var(--dck-radius-l);
+  background: #1c0a0c;
+}
+
+.day h4 {
+  margin: 0 0 0.25rem;
+  font-size: 1.3125rem;
+}
+
+.day ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.day ul li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.75rem 0;
+}
+
+.day ul li + li {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.time {
+  font-weight: 700;
+}
+
+.day strong,
+.opponent {
+  display: block;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+
+.where {
+  padding: 0.125rem 0.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: var(--dck-radius-s);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.where.whereHome {
+  border-color: var(--dck-red);
+  background: var(--dck-red);
+}
+
+@media (max-width: 479px) {
+  .day ul li {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    row-gap: 0.375rem;
+  }
+
+  .where {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
