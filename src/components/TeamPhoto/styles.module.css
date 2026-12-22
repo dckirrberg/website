@@ -1,0 +1,31 @@
+.photo {
+  display: block;
+  overflow: hidden;
+  background: #000;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 88vh;
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
+/* Das Foto zoomt beim Vorbeiscrollen kaum merklich auf (nur wo der Browser es kann) */
+@supports (animation-timeline: view()) {
+  @media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+    .photo img {
+      animation: settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.08);
+  }
+}

@@ -1,110 +1,72 @@
-import React from "react";
-import Layout from "@theme/Layout";
-import styles from "./Downloads.module.css";
+import React from 'react';
+import Layout from '@theme/Layout';
+import {Button, List, PageHero, Section, type ListItem} from '../components/ui';
+import {teams} from '../data/teams';
+import styles from './Downloads.module.css';
 
-type QuickLink = {
-  icon: string;
-  label: string;
-  href: string;
-  external?: boolean;
-};
-
-const dokumenteLinks: QuickLink[] = [
-  { icon: "📝", label: "Mitgliedsantrag.pdf", href: "/dateien/Mitgliederantrag.pdf", external: true },
-  { icon: "📜", label: "Vereinssatzung.pdf", href: "/dateien/DC_Kirrberg_Satzung.pdf", external: true },
-  { icon: "💶", label: "Beitragsordnung.pdf", href: "/dateien/Beitragsordnung.pdf", external: true },
-  { icon: "🏛️", label: "GO Mitgliederversammlung.pdf", href: "/dateien/GO Mitgliederversammlung.pdf", external: true },
-  { icon: "🗳️", label: "Wahlordnung.pdf", href: "/dateien/Wahlordnung.pdf", external: true },
-  { icon: "🤝", label: "Sponsorenkonzept DCK.pdf", href: "/dateien/Sponsorenkonzept_DCK.pdf", external: true },
+const dokumente: ListItem[] = [
+  {icon: 'file', label: 'Mitgliedsantrag', detail: 'PDF', href: '/dateien/Mitgliederantrag.pdf'},
+  {icon: 'file', label: 'Vereinssatzung', detail: 'PDF', href: '/dateien/DC_Kirrberg_Satzung.pdf'},
+  {icon: 'file', label: 'Beitragsordnung', detail: 'PDF', href: '/dateien/Beitragsordnung.pdf'},
+  {
+    icon: 'file',
+    label: 'Geschäftsordnung Mitgliederversammlung',
+    detail: 'PDF',
+    href: '/dateien/GO Mitgliederversammlung.pdf',
+  },
+  {icon: 'file', label: 'Wahlordnung', detail: 'PDF', href: '/dateien/Wahlordnung.pdf'},
 ];
 
-const kalenderLinks: QuickLink[] = [
-  { icon: "📅", label: "ALLE Teams – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Spieltage_26_27_Alle_Termine.ics", external: true },
-  { icon: "🏠📅", label: "ALLE Teams – Heimspiele 2026/2027.ics", href: "/dateien/DC_Kirrberg_Spieltage_26_27_Nur_Heimspiele.ics", external: true },
-  { icon: "1️⃣", label: "DC Kirrberg 1 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_1_Spieltage_26_27.ics", external: true },
-  { icon: "2️⃣", label: "DC Kirrberg 2 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_2_Spieltage_26_27.ics", external: true },
-  { icon: "3️⃣", label: "DC Kirrberg 3 – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_3_Spieltage_26_27.ics", external: true },
-  { icon: "⚔️", label: "DCK Warriors – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Warriors_Spieltage_26_27.ics", external: true },
-  { icon: "🖤", label: "DCK Blackout – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Blackout_Spieltage_26_27.ics", external: true },
-  { icon: "👑", label: "DCK Steelsisters – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_Steel_Sisters_Spieltage_26_27.ics", external: true },
-  { icon: "🎯", label: "DCK KaDartstrophe – Spielplan 2026/2027.ics", href: "/dateien/DC_Kirrberg_KaDartstrophe_Spieltage_26_27.ics", external: true },
+const kalender: ListItem[] = [
+  {
+    icon: 'calendar',
+    label: 'Alle Mannschaften, alle Spiele',
+    detail: 'Kalenderdatei für die Saison 2026/27',
+    href: '/dateien/DC_Kirrberg_Spieltage_26_27_Alle_Termine.ics',
+  },
+  {
+    icon: 'home',
+    label: 'Alle Mannschaften, nur Heimspiele',
+    detail: 'Kalenderdatei für die Saison 2026/27',
+    href: '/dateien/DC_Kirrberg_Spieltage_26_27_Nur_Heimspiele.ics',
+  },
+  ...teams.map((t) => ({
+    icon: 'calendar' as const,
+    label: t.name,
+    detail: `${t.league}, Saison 2026/27`,
+    href: t.calendar,
+  })),
 ];
-
-function QuickLinksGrid({ links }: { links: QuickLink[] }) {
-  return (
-    <div className={styles.quickLinksGrid}>
-      {links.map((link, idx) => (
-        <a
-          key={idx}
-          href={link.href}
-          target={link.external ? "_blank" : undefined}
-          rel={link.external ? "noopener noreferrer" : undefined}
-          className={styles.quickLink}
-        >
-          <span className={styles.quickLinkIcon}>{link.icon}</span>
-          {link.label}
-          {link.external && <span className={styles.quickLinkExternal}>↗</span>}
-        </a>
-      ))}
-    </div>
-  );
-}
 
 export default function Downloads(): JSX.Element {
   return (
-    <Layout title="Downloads" description="Downloads und Dokumente des DC Kirrberg e.V.">
-      <main className={styles.page}>
-        {/* Hero */}
-        <section className={styles.hero}>
-          <div className={styles.heroContent}>
-            <h1 className={styles.heroTitle}>Downloads</h1>
-            <p className={styles.heroSubtitle}>Alles Wichtige direkt zum Download</p>
-            <p className={styles.heroIntro}>
-              Dokumente, Satzung, Ordnungen – und Kalenderimporte für alle Teams.
-            </p>
-          </div>
-        </section>
+    <Layout title="Downloads" description="Satzung, Ordnungen, Mitgliedsantrag und Spielplan-Kalender des DC Kirrberg e.V.">
+      <PageHero
+        image="downloads"
+        title="Dokumente und Spielkalender"
+        lead="Mitgliedsantrag, Satzung und Ordnungen als PDF. Dazu alle Spieltage zum Eintragen in deinen Kalender.">
+        <Button href="#dokumente">Dokumente</Button>
+        <Button href="#kalender" variant="secondary">
+          Spielkalender
+        </Button>
+      </PageHero>
 
-        <div className={styles.divider} />
+      <main>
+        <Section id="dokumente" tone="fade" title="Dokumente" width="narrow">
+          <List items={dokumente} />
+        </Section>
 
-        {/* Dokumente */}
-        <section className={styles.quickLinksSection}>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Dokumente</h2>
-            <p className={styles.sectionSubtitle}>PDFs rund um Verein & Mitgliedschaft</p>
-          </div>
-
-          <QuickLinksGrid links={dokumenteLinks} />
-        </section>
-
-        <div className={styles.divider} />
-
-        {/* Kalender */}
-        <section className={styles.quickLinksSection}>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Kalenderimport</h2>
-            <p className={styles.sectionSubtitle}>
-              ICS-Dateien zum Import in Google/Apple/Outlook Kalender
-            </p>
-          </div>
-
-          <QuickLinksGrid links={kalenderLinks} />
-        </section>
-
-        <div className={styles.divider} />
-
-        {/* Info */}
-        <section className={styles.infoSection}>
-          <div className={styles.infoContent}>
-            <p className={styles.infoText}>
-              Tipp: In vielen Kalender-Apps kannst du die <strong>.ics</strong>-Datei
-              direkt öffnen – der Import startet dann automatisch.
-            </p>
-            <a href="mailto:vorstand@dckirrberg.de" className={styles.infoLink}>
-              vorstand@dckirrberg.de <span>→</span>
-            </a>
-          </div>
-        </section>
+        <Section
+          id="kalender"
+          tone="red"
+          title="Spielkalender 2026/27"
+          intro="Datei antippen, dann übernimmt dein Handy oder Computer die Spieltage in den Kalender. Das klappt mit Apple, Google und Outlook."
+          width="narrow">
+          <List items={kalender} />
+          <p className={styles.note}>
+            Fragen? Schreib an <a href="mailto:vorstand@dckirrberg.de">vorstand@dckirrberg.de</a>.
+          </p>
+        </Section>
       </main>
     </Layout>
   );

@@ -1,0 +1,227 @@
+/* Filter: waagerecht scrollbare Leiste mit Mannschaften */
+.filter {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 calc(-1 * var(--dck-gutter)) 1.25rem;
+  padding: 0 var(--dck-gutter) 0.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--dck-gutter);
+  scrollbar-width: none;
+}
+
+.filter::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex: none;
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: var(--dck-radius-s);
+  background: var(--dck-bg-elevated);
+  box-shadow: inset 0 0 0 1px var(--dck-separator);
+  color: var(--dck-label-2);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  scroll-snap-align: start;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.chip:hover {
+  color: var(--dck-label);
+}
+
+.chip:active {
+  transform: scale(0.96);
+}
+
+.chipOn,
+.chipOn:hover {
+  background: #ffffff;
+  box-shadow: none;
+  color: #000000;
+}
+
+/* Liste */
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: var(--dck-radius-m);
+  background: var(--dck-bg-elevated);
+  overflow: hidden;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 76px;
+  padding: 0.875rem 1.25rem;
+  animation: rowIn 0.35s var(--dck-ease) both;
+}
+
+.row + .row::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 5.25rem;
+  right: 0;
+  height: 1px;
+  background: var(--dck-separator);
+}
+
+@keyframes rowIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+.date {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  width: 3.25rem;
+  line-height: 1.1;
+}
+
+.weekday,
+.month {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--dck-label-2);
+}
+
+.weekday {
+  color: var(--dck-red-text);
+}
+
+.day {
+  font-family: var(--dck-font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--dck-label);
+}
+
+.match {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.teams {
+  font-size: 1rem;
+  line-height: 1.35;
+  color: var(--dck-label);
+  overflow-wrap: break-word;
+}
+
+.teams strong {
+  font-weight: 700;
+}
+
+.vs {
+  margin: 0 0.375rem;
+  color: var(--dck-label-2);
+}
+
+.meta {
+  font-size: 0.875rem;
+  color: var(--dck-label-2);
+}
+
+.badge {
+  flex: none;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--dck-radius-s);
+  background: var(--dck-fill);
+  color: var(--dck-label-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.badgeHome {
+  background: rgba(200, 49, 62, 0.22);
+  color: #ffb3b9;
+}
+
+/* Handy: Heim/Auswärts steht in der Infozeile statt als eigenes Etikett */
+.mobileOnly {
+  display: none;
+}
+
+@media (max-width: 559px) {
+  .row {
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .row + .row::before {
+    left: 4.5rem;
+  }
+
+  .badge {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: inline;
+  }
+}
+
+.skeleton {
+  min-height: 76px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.04) 50%, transparent 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.empty {
+  margin: 0;
+  padding: 1.5rem;
+  border-radius: var(--dck-radius-m);
+  background: var(--dck-bg-elevated);
+  color: var(--dck-label-2);
+}
+
+.more {
+  display: block;
+  min-height: 44px;
+  margin: 1rem auto 0;
+  padding: 0 1.25rem;
+  border: 0;
+  border-radius: var(--dck-radius-s);
+  background: var(--dck-fill);
+  color: var(--dck-label);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.more:hover {
+  background: var(--dck-fill-strong);
+}

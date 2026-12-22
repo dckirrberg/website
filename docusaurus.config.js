@@ -12,6 +12,8 @@ const config = {
   tagline: "GOOD DARTS in Homburg an der Saar",
   url: "https://dckirrberg.de",
   baseUrl: "/",
+  // Deutsch: Seitensprache für Browser und Vorlesehilfen
+  i18n: { defaultLocale: "de", locales: ["de"] },
   onBrokenLinks: "throw",
   markdown: {
   hooks: {
@@ -28,15 +30,25 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
+          breadcrumbs: false,
           sidebarPath: require.resolve("./sidebars.js"),
           // Please change this to your repo.
           editUrl: "https://github.com/dckirrberg/website/edit/main/website/",
         },
-        blog: {
-          showReadingTime: true,
-          // Please change this to your repo.
-          editUrl:
-            "https://github.com/dckirrberg/webiste/edit/main/website/blog/",
+        // Der alte Blog (2021–2023) wird nicht mehr veröffentlicht; die Beiträge
+        // liegen weiter im Ordner blog/.
+        blog: false,
+        pages: {
+          exclude: [
+            "**/_*.{js,jsx,ts,tsx,md,mdx}",
+            "**/_*/**",
+            "**/*.test.{js,jsx,ts,tsx}",
+            "**/__tests__/**",
+            // Nirgends verlinkte Altseiten. Zeile löschen = Seite wieder online.
+            "markdown-page.md",
+            "partner.tsx",
+            "forderungsrangliste_temp.tsx",
+          ],
         },
         theme: {
           customCss: require.resolve("./src/css/custom.css"),
@@ -53,44 +65,35 @@ const config = {
         disableSwitch: true,
         respectPrefersColorScheme: false,
       },
+      // Die Navigation ist eine eigene Komponente (src/theme/Navbar).
+      // Menüpunkte werden in src/data/navigation.ts gepflegt.
       navbar: {
         title: "DC Kirrberg e.V.",
-        items: [
-          { to: "/", label: "Startseite", position: "left", exact: true },
-          { to: "/team", label: "Über uns", position: "left" },
-          { to: "/mitgliedwerden", label: "Mitglied werden", position: "left" },
-          { to: "/ergebnisse", label: "Teams & Ergebnisse", position: "left" },
-          { to: "/jugendabteilung", label: "Jugendabteilung", position: "left" },
-          { to: "/spenden", label: "Spenden", position: "left" },
-          { to: "/sponsoring", label: "Sponsoren", position: "left" },
-          // {
-          //   to: "/forderungsrangliste",
-          //   label: "Forderungsrangliste",
-          //   position: "left",
-          // },
-          { to: "/downloads", label: "Downloads", position: "left" },
-          {
-            href: "https://artikel.dckirrberg.de",
-            label: "Webshop",
-            position: "left",
-          },
-        ],
+        items: [],
       },
       footer: {
         style: "dark",
 
         links: [
           {
-            title: "Mehr",
+            title: "Verein",
             items: [
-              // {
-              //   label: "News",
-              //   to: "/blog",
-              // },
+              { label: "Über uns", to: "/team" },
+              { label: "Mitglied werden", to: "/mitgliedwerden" },
+              { label: "Jugendabteilung", to: "/jugendabteilung" },
+              { label: "Downloads", to: "/downloads" },
+              { label: "Webshop", href: "https://artikel.dckirrberg.de" },
+            ],
+          },
+          {
+            title: "Kontakt",
+            items: [
               {
-                label: "Downloads",
-                to: "/downloads",
+                label: "vorstand@dckirrberg.de",
+                href: "mailto:vorstand@dckirrberg.de",
               },
+              { label: "Spenden", to: "/spenden" },
+              { label: "Sponsoring", to: "/sponsoring" },
             ],
           },
           {

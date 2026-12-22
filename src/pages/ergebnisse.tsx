@@ -1,227 +1,133 @@
-import React from "react";
-import Layout from "@theme/Layout";
-import styles from "./Ergebnisse.module.css";
+import React, {useMemo, useState} from 'react';
+import Layout from '@theme/Layout';
+import clsx from 'clsx';
+import {SPIELPLAN_URL, teams} from '../data/teams';
+import {upcoming, useFixtures} from '../data/fixtures';
+import Calendar from '../components/Calendar';
+import TeamPhoto from '../components/TeamPhoto';
+import {Button, Grid, List, PageHero, Section, Tile, ui} from '../components/ui';
+import styles from './Ergebnisse.module.css';
 
-const teams = [
-  {
-    badge: "1",
-    name: "DC Kirrberg 1",
-    league: "Saarliga 1",
-    tableUrl: "https://2k-dart-software.com/frontend/events/10/event/333/table",
-  },
-  { badge: "2", name: "DC Kirrberg 2", league: "Saarliga 2", tableUrl: "https://2k-dart-software.com/frontend/events/10/event/334/table" },
-  { badge: "3", name: "DC Kirrberg 3", league: "Saarliga 3.3", tableUrl: "https://2k-dart-software.com/frontend/events/10/event/338/table" },
-  { badge: "D", name: "DCK Steelsisters", league: "Saarliga 3.1", tableUrl: "https://2k-dart-software.com/frontend/events/10/event/336/table" },
-  { badge: "B", name: "DCK Blackout", league: "Saarliga 3.4", tableUrl: "https://2k-dart-software.com/frontend/events/10/event/339/table" },
-  { badge: "W", name: "DCK Warriors", league: "Saarliga 3.4", tableUrl: "https://2k-dart-software.com/frontend/events/10/event/339/table" },
-];
+const shortDate = new Intl.DateTimeFormat('de-DE', {
+  weekday: 'short',
+  day: 'numeric',
+  month: 'numeric',
+  timeZone: 'Europe/Berlin',
+});
 
 const quickLinks = [
   {
-    icon: "📊",
-    label: "Saarliga Spielplan & Tabellen",
-    href: "https://spielplan.dckirrberg.de",
-    external: true,
+    icon: 'chart' as const,
+    label: 'Saarliga Spielplan & Tabellen',
+    detail: 'spielplan.dckirrberg.de',
+    href: SPIELPLAN_URL,
   },
   {
-    icon: "🔶",
-    label: "Saarländischer Dartverband",
-    href: "https://www.sadv.de",
-    external: true,
+    icon: 'shield' as const,
+    label: 'Saarländischer Dartverband',
+    detail: 'sadv.de',
+    href: 'https://www.sadv.de',
   },
   {
-    icon: "🏅",
-    label: "Tussberch Masters 25/26",
-    href: "https://masters.dckirrberg.de",
-    external: true,
+    icon: 'trophy' as const,
+    label: 'Tussberch Masters',
+    detail: 'masters.dckirrberg.de',
+    href: 'https://masters.dckirrberg.de',
   },
 ];
 
 export default function Ergebnisse(): JSX.Element {
+  const {status, fixtures} = useFixtures();
+  const [team, setTeam] = useState<string | null>(null);
+  const next = upcoming(fixtures);
+  const shown = useMemo(() => (team ? fixtures.filter((f) => f.team.short === team) : fixtures), [fixtures, team]);
+
   return (
     <Layout
-      title="Ergebnisse"
-      description="Ergebnisse und Spielplan des DC Kirrberg e.V."
-    >
-      <main className={styles.page}>
-        {/* Hero Section */}
-        <section className={styles.hero}>
-          <div className={styles.heroContent}>
-            <h1 className={styles.heroTitle}>Ergebnisse</h1>
-            <p className={styles.heroSubtitle}>Unsere Aktiven im Ligabetrieb</p>
-            <p className={styles.heroIntro}>
-              Mit sechs Mannschaften sind wir im SADV-Ligabetrieb vertreten.
-              Unsere erste Mannschaft spielt in der höchsten saarländischen
-              Liga, der Saarliga 1.
-            </p>
-          </div>
-        </section>
+      title="Mannschaften & Ergebnisse"
+      description="Die sieben Mannschaften des DC Kirrberg e.V. im SADV-Ligabetrieb – Ligen, Tabellen und Spielplan.">
+      <PageHero
+        image="mannschaften"
+        title="Sieben Mannschaften, ein Verein"
+        lead="In der Saison 2026/27 spielen wir mit sieben Mannschaften im SADV. Unsere erste Mannschaft tritt in der höchsten saarländischen Liga an, als Meister der letzten beiden Jahre.">
+        <Button href="#spiele">Spieltermine</Button>
+        <Button href="#tabellen" variant="secondary">
+          Tabellen
+        </Button>
+      </PageHero>
 
-        {/* Divider */}
-        <div className={styles.divider} />
-
-        {/* Quick Links */}
-        <section className={styles.quickLinksSection}>
-          <div className={styles.quickLinksGrid}>
-            {quickLinks.map((link, idx) => (
-              <a
-                key={idx}
-                href={link.href}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noopener noreferrer" : undefined}
-                className={styles.quickLink}
-              >
-                <span className={styles.quickLinkIcon}>{link.icon}</span>
-                {link.label}
-                {link.external && (
-                  <span className={styles.quickLinkExternal}>↗</span>
-                )}
-              </a>
+      <main>
+        <Section id="spiele" title="Alle Spieltermine" intro="Wähle eine Mannschaft, um nur ihre Spiele zu sehen.">
+          <div className={styles.filter} role="group" aria-label="Mannschaft auswählen">
+            {[{short: null, name: 'Alle'}, ...teams].map((t) => (
+              <button
+                key={t.name}
+                type="button"
+                className={clsx(styles.choice, team === t.short && styles.choiceOn)}
+                aria-pressed={team === t.short}
+                onClick={() => setTeam(t.short)}>
+                {t.name.replace('DC Kirrberg ', 'DCK ')}
+              </button>
             ))}
           </div>
-        </section>
-
-        {/* Divider */}
-        <div className={styles.divider} />
-
-        {/* Teams Overview */}
-        <section className={styles.teamsSection}>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Unsere Mannschaften</h2>
-            <p className={styles.sectionSubtitle}>
-              6 Teams im aktiven Spielbetrieb
-            </p>
+          <Calendar key={team ?? 'alle'} status={status} fixtures={shown} />
+          <div className={styles.more}>
+            <Button href="/downloads#kalender" variant="secondary">
+              Termine in den eigenen Kalender
+            </Button>
           </div>
+        </Section>
 
-          <div className={styles.teamsGrid}>
-            {teams.map((team, idx) => {
-              const hasTable = !!team.tableUrl && team.tableUrl.trim() !== "";
-
+        <Section tone="red" title="Unsere Mannschaften">
+          <Grid cols={4}>
+            {teams.map((t) => {
+              const n = next.find((f) => f.team.short === t.short);
               return (
-                <div
-                  key={idx}
-                  className={`${styles.teamCard} ${
-                    hasTable ? styles.teamCardClickable : ""
-                  }`}
-                  onClick={() => {
-                    if (hasTable) {
-                      window.open(team.tableUrl, "_blank", "noopener,noreferrer");
-                    }
-                  }}
-                  role={hasTable ? "link" : undefined}
-                  tabIndex={hasTable ? 0 : undefined}
-                  onKeyDown={(e) => {
-                    if (!hasTable) return;
-                    if (e.key === "Enter" || e.key === " ") {
-                      e.preventDefault();
-                      window.open(team.tableUrl, "_blank", "noopener,noreferrer");
-                    }
-                  }}
-                >
-                  <div className={styles.teamBadge}>{team.badge}</div>
-                  <div className={styles.teamName}>{team.name}</div>
-                  <div className={styles.teamLeague}>{team.league}</div>
-
-                  {hasTable && (
-                    <div className={styles.teamActions}>
-                      <a
-                        href={team.tableUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.teamActionButton}
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        Zur Tabelle {" "}
-                        <span className={styles.teamActionArrow}>↗</span>
-                      </a>
-                    </div>
+                <Tile key={t.name}>
+                  <p className={ui.tileKicker}>{t.league}</p>
+                  <h3 className={ui.tileTitle}>{t.name}</h3>
+                  <p className={ui.tileText}>{t.info}</p>
+                  {n && (
+                    <p className={styles.nextMatch}>
+                      <strong>Nächstes Spiel</strong>
+                      <span>
+                        {shortDate.format(n.start)} gegen {n.opponent}
+                      </span>
+                    </p>
                   )}
-                </div>
+                  <div className={ui.tileFooter}>
+                    <Button href={t.tableUrl ?? SPIELPLAN_URL} variant="link">
+                      Zur Tabelle
+                    </Button>
+                  </div>
+                </Tile>
               );
             })}
+          </Grid>
+        </Section>
+
+        <TeamPhoto />
+
+        <Section
+          id="tabellen"
+          tone="fade"
+          title="Ergebnisse und Tabellen"
+          intro="Direkt vom Saarländischen Dartverband (SADV), immer auf dem neuesten Stand.">
+          <iframe className={styles.embed} src={SPIELPLAN_URL} title="SADV Spielplan und Tabellen" loading="lazy" />
+          <div className={styles.more}>
+            <Button href={SPIELPLAN_URL} variant="secondary">
+              Tabellen groß öffnen
+            </Button>
           </div>
-        </section>
+        </Section>
 
-        {/* Divider */}
-        <div className={styles.divider} />
-
-        {/* Team Photo Section */}
-        <section className={styles.teamPhotoSection}>
-          <div className={styles.sectionHeader}>
-            <h2 className={styles.sectionTitle}>Saisonkader 24/25</h2>
-            <p className={styles.sectionSubtitle}>
-              Unsere Spielerinnen und Spieler
-            </p>
-          </div>
-
-          <div className={styles.teamPhotoContainer}>
-            <div className={styles.teamPhotoWrapper}>
-              <img
-                src="/dateien/team/Mannschaft.jpg"
-                alt="DC Kirrberg Mannschaft"
-                className={styles.teamPhoto}
-              />
-              <div className={styles.teamPhotoCaption}>
-                <span className={styles.captionText}>
-                  DC Kirrberg e.V. -{" "}
-                  <span className={styles.captionSeason}>Saison 2024/25</span>
-                </span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Divider */}
-        <div className={styles.divider} />
-
-        {/* Spielplan Section */}
-        <section className={styles.spielplanSection}>
-          <div className={styles.spielplanContainer}>
-            <div className={styles.spielplanCard}>
-              <div className={styles.spielplanHeader}>
-                <h3 className={styles.spielplanTitle}>
-                  <span className={styles.spielplanTitleIcon}>📊</span>
-                  SADV Ligaübersicht
-                </h3>
-                <a
-                  href="https://spielplan.dckirrberg.de"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.spielplanLink}
-                >
-                  In neuem Tab öffnen
-                  <span>↗</span>
-                </a>
-              </div>
-              <div className={styles.iframeWrapper}>
-                <iframe
-                  src="https://spielplan.dckirrberg.de"
-                  title="SADV Spielplan"
-                  loading="lazy"
-                />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Divider */}
-        <div className={styles.divider} />
-
-        {/* Info Section */}
-        <section className={styles.infoSection}>
-          <div className={styles.infoContent}>
-            <p className={styles.infoText}>
-              Die Ergebnisse und Tabellen werden vom Saarländischen
-              Dartverband e.V. (SADV) bereitgestellt und automatisch
-              aktualisiert. Bei Fragen zu Spielterminen oder Ergebnissen
-              wende dich an unseren Sportwart.
-            </p>
-            <a href="mailto:vorstand@dckirrberg.de" className={styles.infoLink}>
-              vorstand@dckirrberg.de
-              <span>→</span>
-            </a>
-          </div>
-        </section>
+        <Section title="Mehr zum Spielbetrieb" width="narrow">
+          <List items={quickLinks} />
+          <p className={styles.note}>
+            Fragen zu Spielterminen oder Ergebnissen? Schreib an{' '}
+            <a href="mailto:vorstand@dckirrberg.de">vorstand@dckirrberg.de</a>.
+          </p>
+        </Section>
       </main>
     </Layout>
   );

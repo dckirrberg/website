@@ -1,33 +1,27 @@
 import React from 'react';
-import { InstagramEmbed } from 'react-social-media-embed';
 import styles from './InstagramFeed.module.css';
 
-const instagramPosts = [
-  'https://www.instagram.com/dckirrberg/p/DTgLzlZDHa-/',
-  'https://www.instagram.com/dckirrberg/p/DMXHMHxsJPg/',
-  'https://www.instagram.com/dckirrberg/p/DJ1RWCYIJcP/',
-];
+/**
+ * Die letzten Beiträge von @dckirrberg.
+ * Bewusst als reine iFrames (instagram.com/p/<id>/embed) statt mit Instagrams
+ * embed.js: Das Skript lief pro Beitrag erneut und warf im Browser Fehler
+ * ("Script error."). Fehler im iFrame bleiben im iFrame.
+ */
+const postIds = ['DTgLzlZDHa-', 'DMXHMHxsJPg', 'DJ1RWCYIJcP'];
 
 export default function InstagramFeed(): JSX.Element {
   return (
-    <section className={styles.instagramSection}>
-      <h2 className={styles.title}>Folge uns auf Instagram</h2>
-      <p className={styles.subtitle}>@dckirrberg</p>
-      <div className={styles.feedGrid}>
-        {instagramPosts.map((url, idx) => (
-          <div key={idx} className={styles.postWrapper}>
-            <InstagramEmbed url={url} width={328} />
-          </div>
-        ))}
-      </div>
-      <a
-        href="https://www.instagram.com/dckirrberg"
-        target="_blank"
-        rel="noopener noreferrer"
-        className={styles.followButton}
-      >
-        Mehr auf Instagram
-      </a>
-    </section>
+    <div className={styles.feed}>
+      {postIds.map((id, idx) => (
+        <div key={id} className={styles.post}>
+          <iframe
+            src={`https://www.instagram.com/p/${id}/embed/`}
+            title={`Instagram-Beitrag ${idx + 1} von @dckirrberg`}
+            loading="lazy"
+            scrolling="no"
+          />
+        </div>
+      ))}
+    </div>
   );
 }

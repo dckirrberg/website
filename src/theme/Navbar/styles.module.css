@@ -1,0 +1,402 @@
+/*
+ * Durchgehende Glasleiste: schmal, ruhig, ohne Schatten und Glanzeffekte.
+ * Unschärfe nur hinter der Leiste, Fallbacks für reduzierte Transparenz
+ * und erhöhten Kontrast.
+ */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--ifm-z-index-fixed, 200);
+  height: var(--dck-nav-offset);
+  background: rgba(0, 0, 0, 0.35);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color 0.3s var(--dck-ease),
+    border-color 0.3s var(--dck-ease);
+}
+
+/* Sobald Inhalt darunter liegt: dichter, mit Haarlinie */
+.barScrolled {
+  background: rgba(0, 0, 0, 0.88);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .bar,
+  .barScrolled {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: #000000;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .bar,
+  .barScrolled {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: #000000;
+    border-bottom-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  height: 100%;
+  max-width: calc(var(--dck-wide) + 2 * var(--dck-gutter));
+  margin: 0 auto;
+  padding: 0 var(--dck-gutter);
+}
+
+/* ---------- Wappen ---------- */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex: none;
+  min-height: 44px;
+  color: var(--dck-label);
+  font-family: var(--dck-font-display);
+  font-size: 1.375rem;
+  font-style: italic;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.brand:hover {
+  color: var(--dck-label);
+  text-decoration: none;
+}
+
+.logoDisc {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.logoDisc img {
+  width: 100%;
+  height: 100%;
+  transform: scale(1.04);
+}
+
+/* ---------- Desktop-Links ---------- */
+
+.desktopNav {
+  position: relative;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-self: stretch;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.link:hover,
+.linkActive {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.extIcon {
+  opacity: 0.55;
+}
+
+/* Feine rote Linie an der Unterkante der Leiste */
+.indicator {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 3px;
+  width: 0;
+  border-radius: 1px;
+  background: var(--dck-red);
+  opacity: 0;
+  transition:
+    transform 0.35s var(--dck-ease),
+    width 0.35s var(--dck-ease),
+    opacity 0.2s ease,
+    background-color 0.2s ease;
+  pointer-events: none;
+}
+
+.indicatorOn {
+  opacity: 1;
+}
+
+.indicatorHover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.still {
+  transition: none !important;
+}
+
+/* ---------- Hauptaktion ---------- */
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  height: 48px;
+  padding: 0 1.25rem;
+  border-radius: var(--dck-radius-s);
+  background: var(--dck-red);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.cta:hover,
+.ctaActive {
+  background: var(--dck-red-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+@media (min-width: 997px) and (max-width: 1199px) {
+  .brandText {
+    display: none;
+  }
+
+  .inner {
+    gap: 1rem;
+  }
+}
+
+/* ---------- Menü-Knopf: zwei Linien, die zum Kreuz werden ---------- */
+
+.toggle {
+  display: none;
+  align-items: center;
+  gap: 0.625rem;
+  min-height: 48px;
+  padding: 0 0.875rem;
+  border: 2px solid #ffffff;
+  border-radius: var(--dck-radius-s);
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggleLine {
+  position: absolute;
+  left: 0;
+  width: 20px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--dck-label);
+  transition:
+    transform 0.32s var(--dck-ease),
+    top 0.32s var(--dck-ease);
+}
+
+.toggleIcon {
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+.toggleLine:first-child {
+  top: 5px;
+}
+
+.toggleLine:last-child {
+  top: 13px;
+}
+
+.toggleOpen .toggleLine:first-child {
+  top: 9px;
+  transform: rotate(45deg);
+}
+
+.toggleOpen .toggleLine:last-child {
+  top: 9px;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 996px) {
+  .desktopNav {
+    display: none;
+  }
+
+  .inner {
+    gap: 0.75rem;
+  }
+
+  .brand {
+    margin-right: auto;
+  }
+
+  .toggle {
+    display: inline-flex;
+    flex: none;
+  }
+}
+
+/* Am Handy ist der Platz für den Knopf wichtiger als der Name neben dem Wappen */
+@media (max-width: 559px) {
+  .brandText {
+    display: none;
+  }
+
+  .inner {
+    gap: 0.625rem;
+  }
+
+  .cta {
+    padding: 0 0.75rem;
+  }
+
+  .logoDisc {
+    width: 42px;
+    height: 42px;
+  }
+
+  .toggle {
+    padding: 0 0.625rem;
+  }
+}
+
+/* ---------- Vollbild-Menü ---------- */
+
+.barOpen {
+  background: var(--dck-deep);
+}
+
+.overlay {
+  position: fixed;
+  top: var(--dck-nav-offset);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: var(--ifm-z-index-fixed, 200);
+  overflow-y: auto;
+  background: var(--dck-deep);
+  animation: overlayIn 0.3s var(--dck-ease) both;
+}
+
+@keyframes overlayIn {
+  from {
+    opacity: 0;
+  }
+}
+
+.overlayInner {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 1.5rem var(--dck-gutter) calc(2rem + env(safe-area-inset-bottom, 0px));
+}
+
+.bigLinks {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bigLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 60px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.bigLink:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.bigLink.bigLinkActive {
+  box-shadow: inset 5px 0 0 #ffffff;
+  padding-left: 1rem;
+}
+
+.overlayCta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  margin: 1.5rem 0 1rem;
+  border-radius: var(--dck-radius-s);
+  background: #ffffff;
+  color: #000000;
+  font-size: 1.1875rem;
+  font-weight: 700;
+}
+
+.overlayCta:hover {
+  background: #000000;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.moreLinks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.moreLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.moreLink:hover {
+  color: #ffffff;
+}

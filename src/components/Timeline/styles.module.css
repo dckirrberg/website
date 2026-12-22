@@ -1,0 +1,97 @@
+.timeline {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Graue Spur und rote Füllung links */
+.track {
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 7px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--dck-separator);
+  overflow: hidden;
+}
+
+.fill {
+  position: absolute;
+  inset: 0;
+  background: var(--dck-red);
+  transform: scaleY(var(--p, 0));
+  transform-origin: top;
+}
+
+.item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0 0 2rem 2.5rem;
+}
+
+.item:last-child {
+  padding-bottom: 0;
+}
+
+@media (min-width: 735px) {
+  .item {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    column-gap: 2rem;
+    row-gap: 0.25rem;
+  }
+
+  .date {
+    grid-row: span 2;
+  }
+}
+
+.dot {
+  position: absolute;
+  top: 0.3rem;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--dck-bg);
+  box-shadow: inset 0 0 0 2px var(--dck-label-3);
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.3s cubic-bezier(0.3, 1.5, 0.5, 1);
+}
+
+.reached .dot {
+  box-shadow:
+    inset 0 0 0 5px var(--dck-red),
+    0 0 0 4px rgba(200, 49, 62, 0.25);
+  transform: scale(1.1);
+}
+
+.date {
+  padding-top: 0.15rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--dck-label-2);
+  transition: color 0.3s ease;
+}
+
+.reached .date {
+  color: var(--dck-red-text);
+}
+
+.title {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--dck-label);
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.47;
+  color: var(--dck-label-2);
+}
