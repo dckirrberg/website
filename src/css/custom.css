@@ -1,387 +1,324 @@
+@import '@fontsource-variable/sofia-sans/wght.css';
+@import '@fontsource-variable/sofia-sans-condensed/wght.css';
+@import '@fontsource-variable/sofia-sans-condensed/wght-italic.css';
+
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * DC Kirrberg e.V. – globales Theme
+ *
+ * Schwarz trägt die Seite, Dunkelrot und Weiß sind die beiden Gegenflächen.
+ * Das Wappenrot #C8313E gehört Aktionen und Treffern.
+ * Schrift: Sofia Sans, in den Überschriften schmal, fett und kursiv.
+ * Grundgröße 18px, damit sich alles ohne Mühe lesen lässt.
+ *
+ * Kontraste (WCAG):
+ *   Weiß auf --dck-deep #6B0F1A 12:1, Weiß auf --dck-red 5.3:1
+ *   --dck-label-2 #B9B1AF auf Schwarz 9.9:1
+ *   --dck-red-text #FF5C68 auf Schwarz 7:1 (Links, kleine rote Schrift)
  */
 
-/* DC Kirrberg Brand Colors */
-:root {
-  --ifm-color-primary: #C8313E;
-  --ifm-color-primary-dark: #b42b37;
-  --ifm-color-primary-darker: #a92834;
-  --ifm-color-primary-darkest: #8b212b;
-  --ifm-color-primary-light: #ce4651;
-  --ifm-color-primary-lighter: #d3515b;
-  --ifm-color-primary-lightest: #dc737b;
-  --ifm-code-font-size: 95%;
+:root,
+html[data-theme='dark'] {
   color-scheme: dark;
 
-  /* Brand colors - darker/blacker */
-  --dc-heraldic-red: #C8313E;
-  --dc-dark-burgundy: #1a0808;
-  --dc-darker-burgundy: #0d0303;
-  --dc-medium-red: #2a0a0a;
-  --dc-black: #0a0202;
+  /* Marke */
+  --dck-red: #c8313e;
+  --dck-red-hover: #b42b37;
+  --dck-red-text: #ff5c68;
+  --dck-burgundy-1: #1a0505;
+  --dck-burgundy-2: #4a1515;
+  --dck-deep: #6b0f1a;
+  /* Weiß ist Akzent: Schrift, Knöpfe, Logos, Ausgewähltes. Keine weißen Flächen neben Schwarz */
+  --dck-white-hover: #ffdfe2;
+
+  /* Flächen */
+  --dck-bg: #000000;
+  --dck-bg-raised: #120506;
+  --dck-bg-elevated: #1c0a0c;
+  --dck-bg-elevated-2: #2d0a0a;
+  --dck-fill: rgba(255, 255, 255, 0.08);
+  --dck-fill-strong: rgba(255, 255, 255, 0.14);
+  --dck-separator: rgba(255, 255, 255, 0.1);
+
+  /* Schrift-Farben */
+  --dck-label: #ffffff;
+  --dck-label-2: #b9b1af;
+  --dck-label-3: #9c9290;
+
+  /* Schrift, selbst gehostet */
+  --dck-font-text: 'Sofia Sans Variable', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --dck-font-display: 'Sofia Sans Condensed Variable', 'Arial Narrow', Impact, sans-serif;
+
+  /* Form & Raster */
+  --dck-radius-l: 4px;
+  --dck-radius-m: 4px;
+  --dck-radius-s: 2px;
+  --dck-wide: 1360px;
+  --dck-gutter: clamp(20px, 4vw, 32px);
+  --dck-section-space: clamp(2.75rem, 5vw, 4.5rem);
+  --dck-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  /* Infima (Docusaurus) auf die Tokens abbilden */
+  --ifm-color-primary: #ff5c68;
+  --ifm-color-primary-dark: #ff4855;
+  --ifm-color-primary-darker: #ff3d4b;
+  --ifm-color-primary-darkest: #ff1f30;
+  --ifm-color-primary-light: #ff707a;
+  --ifm-color-primary-lighter: #ff7a84;
+  --ifm-color-primary-lightest: #ff9aa1;
+
+  --ifm-background-color: var(--dck-bg);
+  --ifm-background-surface-color: var(--dck-bg-elevated);
+  --ifm-font-size-base: 112.5%;
+  --ifm-font-family-base: var(--dck-font-text);
+  --ifm-heading-font-family: var(--dck-font-display);
+  --ifm-font-color-base: var(--dck-label);
+  --ifm-color-content: var(--dck-label);
+  --ifm-color-content-secondary: var(--dck-label-2);
+  --ifm-heading-color: var(--dck-label);
+  --ifm-heading-font-weight: 800;
+  --ifm-line-height-base: 1.47;
+  --ifm-link-color: var(--dck-red-text);
+  --ifm-link-hover-color: var(--dck-red-text);
+  --ifm-link-hover-decoration: underline;
+  --ifm-hr-border-color: var(--dck-separator);
+  --ifm-toc-border-color: var(--dck-separator);
+  --ifm-table-border-color: var(--dck-separator);
+  --ifm-global-radius: var(--dck-radius-s);
+  --ifm-card-background-color: var(--dck-bg-elevated);
+  --ifm-code-font-size: 95%;
+  --ifm-code-background: var(--dck-fill);
+
+
+  --ifm-menu-color: var(--dck-label);
+  --ifm-menu-color-active: var(--dck-label);
+  --ifm-menu-color-background-active: var(--dck-fill);
+  --ifm-menu-color-background-hover: var(--dck-fill);
+
+  --ifm-footer-background-color: #000;
+  --ifm-footer-color: var(--dck-label-2);
+  --ifm-footer-link-color: var(--dck-label-2);
+  --ifm-footer-link-hover-color: var(--dck-label);
+  --ifm-footer-title-color: var(--dck-label);
+
+  --ifm-button-border-radius: 2px;
+  --ifm-dropdown-background-color: var(--dck-bg-elevated);
 }
 
-/* Dark theme overrides - more black */
-html[data-theme='dark'] {
-  --ifm-background-color: #0a0202;
-  --ifm-background-surface-color: #120505;
-  --ifm-navbar-background-color: #0a0202;
-  --ifm-footer-background-color: #0a0202;
+/* ============================================
+   Basis
+   ============================================ */
+
+html {
+  background-color: var(--dck-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
-/* Navbar styling */
-.navbar {
-  background: linear-gradient(180deg, #0a0202 0%, #120505 100%);
-  border-bottom: 2px solid #C8313E;
-  box-shadow: 0 2px 10px rgba(200, 49, 62, 0.2);
+body {
+  background-color: var(--dck-bg);
+  color: var(--dck-label);
+  font-size: 1rem; /* 18px, skaliert mit der Browser-Schriftgröße */
 }
 
-/* Brand */
-.navbar__title {
+h1,
+h2,
+h3 {
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background: rgba(200, 49, 62, 0.5);
   color: #ffffff;
-  font-weight: 700;
 }
 
-/* Desktop navbar links as "buttons" */
-.navbar__link {
-  color: rgba(255, 255, 255, 0.92);
-  font-weight: 700;
-  margin: 0 0.18rem;
-
-  display: inline-flex;
-  align-items: center;
-
-  padding: 0.45rem 1.2rem;
-  border-radius: 14px;
-
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(200, 49, 62, 0.18);
-
-  transition:
-    transform 0.18s ease,
-    background 0.18s ease,
-    border-color 0.18s ease,
-    color 0.18s ease;
+:focus-visible {
+  outline: 2px solid var(--dck-red-text);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
-/* Hover */
-.navbar__link:hover {
-  color: #ffffff;
-  background: rgba(200, 49, 62, 0.10);
-  border-color: rgba(200, 49, 62, 0.40);
-  transform: translateY(-1px);
-  text-decoration: none;
+a {
+  transition: color 0.2s var(--dck-ease);
 }
 
-/* Active stays colored (Desktop) */
-.navbar__link--active,
-.navbar__link[aria-current="page"] {
-  color: #ffffff !important;
-  background: rgba(200, 49, 62, 0.18);
-  border-color: rgba(200, 49, 62, 0.60);
+/* ============================================
+   Navigation: eigene Glas-Ebene in src/theme/Navbar
+   ============================================ */
+
+:root {
+  --dck-nav-offset: 72px;
+  /* Höhe der Sponsorenleiste unter dem Startbild */
+  --dck-strip: 108px;
 }
 
-/* Keyboard focus */
-.navbar__link:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(200, 49, 62, 0.35);
+html {
+  scroll-padding-top: calc(var(--dck-nav-offset) + 12px);
+  /* Sticky-Elemente von Doku und Blog unter der Leiste halten */
+  --ifm-navbar-height: var(--dck-nav-offset);
 }
 
-/* No external link icon in navbar */
-.navbar__link--external::after {
-  display: none !important;
-  content: none !important;
+/* Platz unter der schwebenden Leiste; Seitenköpfe ziehen ihren
+   Hintergrund wieder darunter (layout.md › extend content beneath bars) */
+.main-wrapper {
+  padding-top: var(--dck-nav-offset);
 }
 
-/* Mobile (Burger) menu items: same button style */
-.navbar-sidebar .menu__link {
-  color: rgba(255, 255, 255, 0.92);
-  font-weight: 700;
+/* ============================================
+   Footer
+   ============================================ */
 
-  display: flex;
-  align-items: center;
-
-  padding: 0.65rem 0.9rem;
-  margin: 0.25rem 0;
-
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(200, 49, 62, 0.18);
-
-  transition:
-    transform 0.18s ease,
-    background 0.18s ease,
-    border-color 0.18s ease,
-    color 0.18s ease;
-}
-
-.navbar-sidebar .menu__link:hover {
-  color: #ffffff;
-  background: rgba(200, 49, 62, 0.10);
-  border-color: rgba(200, 49, 62, 0.40);
-  transform: translateY(-1px);
-}
-
-/* Active stays colored (Mobile sidebar) */
-.navbar-sidebar .menu__link--active,
-.navbar-sidebar .menu__link[aria-current="page"] {
-  color: #ffffff !important;
-  background: rgba(200, 49, 62, 0.18);
-  border-color: rgba(200, 49, 62, 0.60);
-}
-
-
-/* Footer styling */
 .footer {
-  background: linear-gradient(180deg, #120505 0%, #0a0202 100%);
-  border-top: 2px solid #C8313E;
+  background-color: #000;
+  padding: 3rem var(--dck-gutter) 2.5rem;
+}
+
+.footer > .container {
+  max-width: var(--dck-wide);
+  padding: 0;
+}
+
+/* Auf dem Tablet zwei Spalten; am Handy wäre die E-Mail-Adresse zu breit */
+@media (min-width: 520px) and (max-width: 996px) {
+  .footer__links .footer__col {
+    --ifm-col-width: 50%;
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
 }
 
 .footer__title {
-  color: #ffffff;
+  font-family: var(--dck-font-display);
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.footer__item {
+  padding: 0.125rem 0;
 }
 
 .footer__link-item {
-  color: rgba(255, 255, 255, 0.8);
-  transition: color 0.2s ease;
+  font-size: 1rem;
+  line-height: 2;
 }
 
 .footer__link-item:hover {
-  color: #C8313E;
+  text-decoration: underline;
 }
 
-/* Button styles */
-.button--primary {
-  background: linear-gradient(135deg, #C8313E 0%, #a02830 100%);
-  border: none;
-  color: #ffffff;
+.footer__link-item svg {
+  display: none;
+}
+
+.footer__bottom {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--dck-separator);
+}
+
+.footer__copyright {
+  font-size: 0.9375rem;
+  color: var(--dck-label-2);
+}
+
+/* ============================================
+   Infima-Komponenten (Blog, Impressum, Markdown-Seiten)
+   ============================================ */
+
+.button {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 600;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(200, 49, 62, 0.3);
+}
+
+.button--primary {
+  background-color: var(--dck-red);
+  border-color: var(--dck-red);
+  color: #ffffff;
 }
 
 .button--primary:hover {
-  background: linear-gradient(135deg, #d64050 0%, #C8313E 100%);
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(200, 49, 62, 0.4);
+  background-color: var(--dck-red-hover);
+  border-color: var(--dck-red-hover);
   color: #ffffff;
 }
 
 .button--secondary {
-  background: transparent;
-  border: 2px solid #C8313E;
-  color: #C8313E;
-  font-weight: 600;
-  transition: all 0.3s ease;
+  background-color: var(--dck-fill);
+  border-color: transparent;
+  color: var(--dck-label);
 }
 
 .button--secondary:hover {
-  background: #C8313E;
-  color: #ffffff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 15px rgba(200, 49, 62, 0.3);
+  background-color: var(--dck-fill-strong);
+  border-color: transparent;
+  color: var(--dck-label);
 }
 
-/* Card hover effects */
 .card {
-  background: rgba(45, 10, 10, 0.5);
-  border: 1px solid rgba(200, 49, 62, 0.2);
-  border-radius: 12px;
-  transition: all 0.3s ease;
+  background: var(--dck-bg-elevated);
+  border-radius: var(--dck-radius-m);
+  box-shadow: none;
 }
 
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 30px rgba(200, 49, 62, 0.2);
-  border-color: rgba(200, 49, 62, 0.4);
+.markdown h1,
+.markdown h2 {
+  font-family: var(--dck-font-display);
+  letter-spacing: -0.02em;
 }
 
-/* Code highlighting */
+.markdown h1 {
+  font-style: italic;
+  font-weight: 800;
+}
+
+.pagination-nav__link {
+  border-color: var(--dck-separator);
+  border-radius: var(--dck-radius-m);
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--dck-fill-strong);
+}
+
 .docusaurus-highlight-code-line {
-  background-color: rgba(200, 49, 62, 0.1);
+  background-color: rgba(200, 49, 62, 0.2);
   display: block;
   margin: 0 calc(-1 * var(--ifm-pre-padding));
   padding: 0 var(--ifm-pre-padding);
 }
 
-html[data-theme='dark'] .docusaurus-highlight-code-line {
-  background-color: rgba(200, 49, 62, 0.2);
-}
-
-/* Links */
-a {
-  color: #C8313E;
-  transition: color 0.2s ease;
-}
-
-a:hover {
-  color: #d64050;
-  text-decoration: none;
-}
-
-/* Hero CTA buttons */
-.hero .button {
-  margin: 0.5rem;
-}
-
-/* Scrollbar styling for dark theme */
-html[data-theme='dark'] ::-webkit-scrollbar {
-  width: 10px;
-}
-
-html[data-theme='dark'] ::-webkit-scrollbar-track {
-  background: #0a0202;
-}
-
-html[data-theme='dark'] ::-webkit-scrollbar-thumb {
-  background: #2a0a0a;
-  border-radius: 5px;
-}
-
-html[data-theme='dark'] ::-webkit-scrollbar-thumb:hover {
-  background: #C8313E;
-}
-
 /* ============================================
-   Global Animation Keyframes
+   Bewegung: nur wenn gewünscht
    ============================================ */
 
-/* Entrance animations */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
 
-@keyframes fadeInScale {
-  from {
-    opacity: 0;
-    transform: scale(0.9);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+/* Impressum: eine ruhige Textspalte in der Breite der übrigen Seiten */
+.docs-doc-page main > .container {
+  max-width: calc(var(--dck-wide) + 2 * var(--dck-gutter));
+  padding: clamp(2rem, 5vw, 4rem) var(--dck-gutter);
 }
 
-@keyframes slideInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
+.docs-doc-page .markdown h1 {
+  font-size: clamp(2.4rem, 1.4rem + 4.2vw, 5rem);
 }
 
-@keyframes slideInRight {
-  from {
-    opacity: 0;
-    transform: translateX(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateX(0);
-  }
-}
-
-/* Float animation for subtle movement */
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-}
-
-/* Floating particles animation */
-@keyframes floatUp {
-  0% {
-    transform: translateY(100%) translateX(0);
-    opacity: 0;
-  }
-  10% {
-    opacity: 0.6;
-  }
-  90% {
-    opacity: 0.6;
-  }
-  100% {
-    transform: translateY(-100vh) translateX(20px);
-    opacity: 0;
-  }
-}
-
-/* Glow pulse for stats */
-@keyframes glowPulse {
-  0%, 100% {
-    text-shadow: 0 0 10px rgba(200, 49, 62, 0.3);
-  }
-  50% {
-    text-shadow: 0 0 20px rgba(200, 49, 62, 0.6), 0 0 30px rgba(200, 49, 62, 0.3);
-  }
-}
-
-/* Count up scale effect */
-@keyframes countUp {
-  from {
-    opacity: 0;
-    transform: scale(0.5);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-
-/* Stagger delay utility classes */
-.stagger-1 { animation-delay: 0.1s; }
-.stagger-2 { animation-delay: 0.2s; }
-.stagger-3 { animation-delay: 0.3s; }
-.stagger-4 { animation-delay: 0.4s; }
-.stagger-5 { animation-delay: 0.5s; }
-
-/* === FIX: Desktop-Navbarlinks auf Mobile ausblenden (sicher) === */
-@media (max-width: 996px) {
-  /* Alle Top-Navbar Links/Items ausblenden (die "Button"-Pills oben) */
-  .navbar__item.navbar__link,
-  .navbar__item.dropdown,
-  .navbar__item.dropdown--hoverable {
-    display: none !important;
-  }
-
-  /* Brand (Logo/Titel) und Burger behalten */
-  .navbar__brand {
-    display: flex !important;
-  }
-
-  .navbar__toggle {
-    display: inline-flex !important;
-  }
-}
-
-/* Desktop: Burger aus */
-@media (min-width: 997px) {
-  .navbar__toggle {
-    display: none !important;
-  }
+.docs-doc-page .markdown h2 {
+  font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
 }

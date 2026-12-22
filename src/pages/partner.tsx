@@ -1,7 +1,6 @@
 import React from "react";
 import Layout from "@theme/Layout";
 import ThemedImage from '@theme/ThemedImage';
-import styles from "./index.module.css";
 
 export default function partner() {
   return (

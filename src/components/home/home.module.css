@@ -1,0 +1,598 @@
+/* Startseite unterhalb des Boards. Farben und Maße aus src/css/custom.css */
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.wrap {
+  width: 100%;
+  max-width: calc(var(--dck-wide) + 2 * var(--dck-gutter));
+  margin: 0 auto;
+  padding: 0 var(--dck-gutter);
+}
+
+.h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 1.5rem + 2.9vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.lead {
+  max-width: 34em;
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+/* ---------- Knöpfe: sehen immer wie Knöpfe aus ---------- */
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 1.75rem;
+}
+
+.buttonLight,
+.buttonLine {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 0.5rem 1.75rem;
+  border: 2px solid #fff;
+  border-radius: var(--dck-radius-s);
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+
+.buttonLight:hover,
+.buttonLine:hover {
+  text-decoration: none;
+}
+
+.buttonLight:hover {
+  background: var(--dck-white-hover);
+  border-color: var(--dck-white-hover);
+  color: #000;
+}
+
+.buttonLine {
+  background: transparent;
+  color: #fff;
+}
+
+.buttonLine:hover {
+  background: #fff;
+  color: #000;
+}
+
+.buttonDarkLine {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 0.5rem 1.75rem;
+  border: 2px solid #fff;
+  border-radius: var(--dck-radius-s);
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
+
+.buttonLight:hover,
+.buttonLine:hover {
+  text-decoration: none;
+}
+
+.buttonLight:hover {
+  background: var(--dck-white-hover);
+  border-color: var(--dck-white-hover);
+  color: #000;
+}
+
+.buttonLine {
+  background: transparent;
+  color: #fff;
+}
+
+.buttonLine:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ---------- Sponsorenleiste ---------- */
+
+/* Setzt den roten Schein des Startbilds fort und geht in das Training über */
+.strip {
+  background: var(--dck-deep);
+}
+
+.stripInner {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 3rem);
+  min-height: var(--dck-strip);
+}
+
+.stripLabel {
+  flex: none;
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stripLogos {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: clamp(0.5rem, 1vw, 0.875rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Jedes Logo auf einem eigenen weißen Schild, wie die Felder der Scheibe */
+.stripLogos li,
+.logos li {
+  display: grid;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--dck-radius-l);
+  background: #fff;
+}
+
+.stripLogos li {
+  flex: 1;
+  height: 80px;
+  padding: 0.5rem 0.625rem;
+}
+
+/* ---------- Training ---------- */
+
+.training {
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+  background: var(--dck-deep);
+  color: #fff;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.2vw, 1.25rem);
+  margin: clamp(1.75rem, 3vw, 2.75rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Ein Kalenderblatt pro Tag. Rot: offen für alle. Schwarz: Damen und Jugend. Weiß: heute */
+.day {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--dck-radius-l);
+  background: var(--dck-red);
+  color: #fff;
+}
+
+.day.dayGroup {
+  background: #000;
+}
+
+.day p {
+  margin: 0;
+}
+
+.dayName {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.625rem;
+  margin: 0;
+  padding: 1.125rem 1.125rem 0;
+  font-size: clamp(1.7rem, 0.9rem + 1.75vw, 2.4rem);
+  line-height: 1;
+  color: inherit;
+}
+
+.today {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--dck-radius-s);
+  background: #fff;
+  color: #000;
+  font-family: var(--dck-font-text);
+  font-size: 0.9375rem;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.dayBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0.375rem 1.125rem 1.25rem;
+}
+
+.day .dayTime {
+  margin-bottom: clamp(1.5rem, 3vw, 2.75rem);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.dayTitle {
+  margin-top: auto;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.dayPlace {
+  line-height: 1.35;
+}
+
+.trainingNote {
+  margin: 1.75rem 0 0;
+  font-size: 1.1875rem;
+}
+
+.places {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.5rem, 4vw, 4rem);
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.places li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.places p {
+  margin: 0;
+}
+
+/* ---------- Der Verein ---------- */
+
+.about {
+  background: #000;
+  padding-bottom: clamp(3.5rem, 6vw, 6rem);
+}
+
+.aboutText {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 1.25rem clamp(2rem, 5vw, 5rem);
+  padding-top: clamp(2rem, 4vw, 4rem);
+}
+
+/* ---------- Kalender ---------- */
+
+.dates {
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+  background: #000;
+}
+
+.datesBox {
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* ---------- Meistertitel ---------- */
+
+.champions {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+.championsImage {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  margin: auto 0;
+  object-fit: contain;
+  object-position: 100% 50%;
+  /* Der rote Schein läuft oben und unten weich aus */
+  -webkit-mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(transparent, #000 8%, #000 92%, transparent);
+}
+
+.championsText {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 44%;
+  min-height: clamp(640px, 56vw, 900px);
+  padding: 3rem 0;
+}
+
+.titleList {
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.titleList li {
+  display: grid;
+  grid-template-columns: 6rem minmax(0, 1fr);
+  gap: 0 1rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+}
+
+.season {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.league {
+  font-family: var(--dck-font-display);
+  font-size: clamp(1.8rem, 1.3rem + 1.4vw, 2.5rem);
+  font-style: italic;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.note {
+  grid-column: 2;
+}
+
+/* ---------- Instagram ---------- */
+
+.insta {
+  padding: clamp(4rem, 7vw, 7rem) 0;
+  background: #000;
+}
+
+.insta .lead {
+  margin-top: 1.25rem;
+}
+
+.instaFeed {
+  margin-top: 2rem;
+}
+
+/* ---------- Sponsoren ---------- */
+
+.partners {
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+  background: linear-gradient(#000, var(--dck-deep));
+}
+
+.logos {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1vw, 0.875rem);
+  margin: clamp(1.75rem, 3vw, 2.75rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.logos li {
+  height: 128px;
+  padding: 0.875rem;
+}
+
+.logo {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+}
+
+.logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ---------- Kontakt ---------- */
+
+.contact {
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+  background: var(--dck-deep);
+  color: #fff;
+}
+
+.contact a:not(.buttonLight) {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  margin: clamp(2rem, 4vw, 3.5rem) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.person img {
+  flex: none;
+  width: clamp(104px, 11vw, 160px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 22%;
+}
+
+.person p {
+  margin: 0;
+}
+
+.person a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+}
+
+.personName {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.join {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ---------- Schmal ---------- */
+
+@media (max-width: 1099px) {
+  .people {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 899px) {
+  .aboutText,
+  .places {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Ein Tag pro Zeile: links der Tag, rechts was stattfindet */
+  .week {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.625rem;
+  }
+
+  .day {
+    display: grid;
+    grid-template-columns: minmax(8.75rem, 0.8fr) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .dayName {
+    padding: 1rem 0.5rem 1rem 1rem;
+    font-size: 1.75rem;
+  }
+
+  .dayBody {
+    padding: 0.875rem 1rem 0.875rem 0;
+  }
+
+  .day .dayTime {
+    margin-bottom: 0.25rem;
+  }
+
+  .stripInner {
+    display: block;
+    padding-top: 0.875rem;
+    padding-bottom: 1rem;
+  }
+
+  .stripLabel {
+    margin-bottom: 0.625rem;
+    font-size: 1rem;
+  }
+
+  .championsImage {
+    position: static;
+    display: block;
+    height: auto;
+  }
+
+  .championsText {
+    width: auto;
+    min-height: 0;
+    padding: 2rem 0 0;
+  }
+
+  .logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+  }
+
+  .logos li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .logos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 599px) {
+  /* Alle sieben Logos auf einen Blick, ohne Wischen */
+  .stripLogos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .stripLogos li {
+    height: 50px;
+    padding: 0.25rem 0.375rem;
+  }
+
+  .logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .logos li {
+    height: 104px;
+  }
+
+  .logos li:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .buttons,
+  .join {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .buttonLine,
+  .buttonLight {
+    width: 100%;
+  }
+}

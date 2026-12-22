@@ -1,6 +1,6 @@
 import React from 'react';
-import styles from './SponsorBar.module.css';
 import sponsorData from '../../data/sponsors.json';
+import {ui} from '../ui';
 
 type Sponsor = {
   name: string;
@@ -8,36 +8,28 @@ type Sponsor = {
   logo: string;
 };
 
-export default function SponsorBar(): JSX.Element {
+/** Logo-Raster aller Sponsoren aus src/data/sponsors.json. */
+export default function SponsorLogos(): JSX.Element {
   return (
-    <section className={styles.sponsorBar}>
-      <h2 className={styles.sponsorTitle}>Unsere Sponsoren</h2>
-      <div className={styles.sponsorGrid}>
-        {sponsorData.sponsors.map((sponsor: Sponsor, idx: number) => (
-          <div key={idx} className={styles.sponsorItem}>
-            {sponsor.url ? (
-              <a
-                href={sponsor.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.sponsorLink}
-              >
-                <img
-                  src={sponsor.logo}
-                  alt={sponsor.name}
-                  className={styles.sponsorLogo}
-                />
-              </a>
-            ) : (
-              <img
-                src={sponsor.logo}
-                alt={sponsor.name}
-                className={styles.sponsorLogo}
-              />
-            )}
-          </div>
-        ))}
-      </div>
-    </section>
+    <ul className={ui.logos}>
+      {(sponsorData.sponsors as Sponsor[]).map((sponsor) => (
+        <li key={sponsor.name}>
+          {sponsor.url ? (
+            <a
+              href={sponsor.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={ui.logoTile}
+              aria-label={`${sponsor.name} (öffnet in neuem Tab)`}>
+              <img src={sponsor.logo} alt="" loading="lazy" decoding="async" />
+            </a>
+          ) : (
+            <div className={ui.logoTile}>
+              <img src={sponsor.logo} alt={sponsor.name} loading="lazy" decoding="async" />
+            </div>
+          )}
+        </li>
+      ))}
+    </ul>
   );
 }
