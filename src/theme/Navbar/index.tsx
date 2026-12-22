@@ -34,6 +34,34 @@ function useScrolled(): boolean {
   return scrolled;
 }
 
+/**
+ * "Mitglied werden" soll immer nur einmal zu sehen sein: Solange ein Knopf der
+ * Seite (data-join) im Bild ist, bleibt der in der Leiste weg.
+ */
+function useJoinInView(pathname: string): boolean {
+  // Auf der Startseite steht der große Knopf beim Laden im Bild
+  const [inView, setInView] = useState(normalize(pathname) === '/');
+  useEffect(() => {
+    const buttons = document.querySelectorAll('[data-join]');
+    if (buttons.length === 0) {
+      setInView(false);
+      return undefined;
+    }
+    const visible = new Set<Element>();
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => (e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)));
+        setInView(visible.size > 0);
+      },
+      // Was unter der Leiste liegt, zählt als nicht sichtbar
+      {rootMargin: '-72px 0px 0px 0px'},
+    );
+    buttons.forEach((b) => observer.observe(b));
+    return () => observer.disconnect();
+  }, [pathname]);
+  return inView;
+}
+
 function NavLink({
   item,
   className,
@@ -197,6 +225,9 @@ export default function Navbar(): JSX.Element {
   const scrolled = useScrolled();
   const [open, setOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
+  const joinInView = useJoinInView(pathname);
+  // Auch das offene Menü hat einen eigenen Knopf
+  const hideCta = joinInView || open;
 
   const close = useCallback(() => {
     setOpen(false);
@@ -211,12 +242,12 @@ export default function Navbar(): JSX.Element {
   return (
     <>
     <header className={clsx(styles.bar, (scrolled || open) && styles.barScrolled, open && styles.barOpen)}>
-      <div className={styles.inner}>
+      <div className={clsx(styles.inner, hideCta && styles.innerNoCta)}>
         <Brand onClick={open ? close : undefined} />
         <DesktopLinks pathname={pathname} />
         <Link
           to={primaryAction.to}
-          className={clsx(styles.cta, isActive(pathname, primaryAction.to) && styles.ctaActive)}>
+          className={clsx(styles.cta, isActive(pathname, primaryAction.to) && styles.ctaActive, hideCta && styles.ctaHidden)}>
           {primaryAction.label}
         </Link>
         <button

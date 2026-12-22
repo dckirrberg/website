@@ -12,6 +12,7 @@ export const navItems: NavItem[] = [
   {label: 'Startseite', to: '/', icon: 'home'},
   {label: 'Training', to: '/#training', icon: 'clock'},
   {label: 'Mannschaften', to: '/ergebnisse', icon: 'trophy'},
+  {label: 'Termine', to: '/termine', icon: 'calendar'},
   {label: 'Jugend', to: '/jugendabteilung', icon: 'sparkle'},
   {label: 'Über uns', to: '/team', icon: 'users'},
   {label: 'Downloads', to: '/downloads', icon: 'download'},

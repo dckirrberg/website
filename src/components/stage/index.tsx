@@ -107,7 +107,7 @@ export default function Stage(): JSX.Element {
             Wir sind der Dartverein in Homburg-Kirrberg. Ob erster Wurf oder Liga: Bei uns ist jeder willkommen.
           </p>
           <div className={styles.actions}>
-            <Link to="/mitgliedwerden" className={styles.primary}>
+            <Link to="/mitgliedwerden" className={styles.primary} data-join>
               Mitglied werden
             </Link>
             <a href="#training" className={styles.secondary}>

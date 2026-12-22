@@ -81,6 +81,7 @@ const config = {
               { label: "Über uns", to: "/team" },
               { label: "Mitglied werden", to: "/mitgliedwerden" },
               { label: "Jugendabteilung", to: "/jugendabteilung" },
+              { label: "Termine", to: "/termine" },
               { label: "Downloads", to: "/downloads" },
               { label: "Webshop", href: "https://artikel.dckirrberg.de" },
             ],

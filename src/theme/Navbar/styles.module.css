@@ -400,3 +400,22 @@
 .moreLink:hover {
   color: #ffffff;
 }
+
+/* Knopf der Leiste weg, wenn die Seite schon einen zeigt. Am Rechner behält er
+   seinen Platz, damit nichts springt */
+.cta.ctaHidden {
+  visibility: hidden;
+}
+
+@media (max-width: 996px) {
+  .cta.ctaHidden {
+    display: none;
+  }
+}
+
+/* Am Handy bekommt dann der Vereinsname den Platz */
+@media (max-width: 559px) {
+  .inner.innerNoCta .brandText {
+    display: inline;
+  }
+}
