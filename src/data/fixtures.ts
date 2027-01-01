@@ -47,7 +47,8 @@ export function parseIcs(text: string): Fixture[] {
       const categories = (ev.CATEGORIES ?? '').split(',');
       const team = teams.find((t) => categories.includes(t.icsName));
       const summary = ev.SUMMARY ?? '';
-      if (team && !categories.includes('Spielfrei') && ev.DTSTART) {
+      // Abgesagte Spiele (Gegner ausgeschieden) bleiben nur in der Kalenderdatei
+      if (team && !categories.includes('Spielfrei') && ev.STATUS !== 'CANCELLED' && ev.DTSTART) {
         const {date, allDay} = parseDate(ev.DTSTART);
         const description = (ev.DESCRIPTION ?? '').replace(/\\n/g, '\n').replace(/\\,/g, ',');
         const [left, right] = summary.split(' – ');

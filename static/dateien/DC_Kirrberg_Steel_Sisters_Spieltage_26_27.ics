@@ -62,14 +62,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:372e2fb81ec8b815aec9f1bb@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20261206T110000Z
-SUMMARY:DC Kirrberg Steel Sisters – DC Brückenschänke
+SUMMARY:Entfällt: DC Kirrberg Steel Sisters – DC Brückenschänke
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 6\nHeimspiel v
- on DC Kirrberg Steel Sisters
+ on DC Kirrberg Steel Sisters\nEntfällt: DC Brückenschänke ist aus der L
+ iga ausgeschieden.
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+SEQUENCE:1
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ae7aaa4d09c47d5bde2c7d31@dckirrberg.de
@@ -162,14 +164,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3c032f878141a6bcf0635d3c@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270417T130000Z
-SUMMARY:DC Brückenschänke – DC Kirrberg Steel Sisters
+SUMMARY:Entfällt: DC Brückenschänke – DC Kirrberg Steel Sisters
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 15\nAuswärtss
- piel von DC Kirrberg Steel Sisters
+ piel von DC Kirrberg Steel Sisters\nEntfällt: DC Brückenschänke ist aus
+  der Liga ausgeschieden.
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+SEQUENCE:1
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13d8ed7db57d5972c2156f0b@dckirrberg.de
