@@ -83,6 +83,18 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:e4520a26ce9e9e5385333661@dckirrberg.de
+DTSTAMP:20270101T120000Z
+DTSTART:20261010T130000Z
+SUMMARY:DC Kirrberg 3 – DC Bliestal 2
+DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg 3
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:836b184dc4de3e9f8484c8ab@dckirrberg.de
 DTSTAMP:20260802T181854Z
 DTSTART:20261031T140000Z
@@ -414,14 +426,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:372e2fb81ec8b815aec9f1bb@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20261206T110000Z
-SUMMARY:DC Kirrberg Steel Sisters – DC Brückenschänke
+SUMMARY:Entfällt: DC Kirrberg Steel Sisters – DC Brückenschänke
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 6\nHeimspiel v
- on DC Kirrberg Steel Sisters
+ on DC Kirrberg Steel Sisters\nEntfällt: DC Brückenschänke ist aus der L
+ iga ausgeschieden.
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+SEQUENCE:1
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1185bb3c9a7c722faaf1de68@dckirrberg.de
@@ -464,17 +478,6 @@ SUMMARY:DC Thats Life 1 – DC Kirrberg 1
 DESCRIPTION:Saison 2026/2027\nLiga: 1. Saarliga\nSpieltag: 7\nAuswärtsspie
  l von DC Kirrberg 1
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 1
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:e4520a26ce9e9e5385333661@dckirrberg.de
-DTSTAMP:20260802T181854Z
-DTSTART:20261212T140000Z
-SUMMARY:DC Kirrberg 3 – DC Bliestal 2
-DESCRIPTION:Saison 2026/2027\nLiga: 2. Saarliga 1\nSpieltag: 7\nHeimspiel v
- on DC Kirrberg 3
-CATEGORIES:Darts,DC Kirrberg,DC Kirrberg 3
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -546,12 +549,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:a94d15afe72282c503450376@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270109T140000Z
-SUMMARY:DC Streufeuer GmbH – DC Kirrberg Blackout
+SUMMARY:DC Streufeuer – DC Kirrberg Blackout
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 8\nAuswärtssp
  iel von DC Kirrberg Blackout
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -673,12 +677,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac69345d72ccef5717c533bc@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270124T140000Z
-SUMMARY:DC Thaler Eck – DC Kirrberg KaDartstrophe
-DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 7\nAuswärtssp
- iel von DC Kirrberg KaDartstrophe
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -980,6 +985,18 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:7474e3e0895cb219f318b7ff@dckirrberg.de
+DTSTAMP:20270101T120000Z
+DTSTART:20270403T130000Z
+SUMMARY:Fear of the Darts 1 – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 11\nAuswärtss
+ piel von DC Kirrberg KaDartstrophe
+CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:f28730405824f79f3eee7fff@dckirrberg.de
 DTSTAMP:20260802T181854Z
 DTSTART:20270410T130000Z
@@ -998,17 +1015,6 @@ SUMMARY:DC Kirrberg Warriors – DC Steel Dragons 2
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 2\nSpieltag: 14\nHeimspiel 
  von DC Kirrberg Warriors
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Warriors
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-UID:7474e3e0895cb219f318b7ff@dckirrberg.de
-DTSTAMP:20260802T181854Z
-DTSTART:20270410T130000Z
-SUMMARY:Fear of the Darts 1 – DC Kirrberg KaDartstrophe
-DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 11\nAuswärtss
- piel von DC Kirrberg KaDartstrophe
-CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1080,14 +1086,16 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:3c032f878141a6bcf0635d3c@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270417T130000Z
-SUMMARY:DC Brückenschänke – DC Kirrberg Steel Sisters
+SUMMARY:Entfällt: DC Brückenschänke – DC Kirrberg Steel Sisters
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 1\nSpieltag: 15\nAuswärtss
- piel von DC Kirrberg Steel Sisters
+ piel von DC Kirrberg Steel Sisters\nEntfällt: DC Brückenschänke ist aus
+  der Liga ausgeschieden.
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Steel Sisters
-STATUS:CONFIRMED
-TRANSP:OPAQUE
+SEQUENCE:1
+STATUS:CANCELLED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:10f4ee70e18696368d67a7ac@dckirrberg.de
@@ -1257,12 +1265,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:74823a84f1358b9b6a54609a@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270530T130000Z
-SUMMARY:DC Kirrberg Blackout – DC Streufeuer GmbH
+SUMMARY:DC Kirrberg Blackout – DC Streufeuer
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 3\nSpieltag: 17\nHeimspiel 
  von DC Kirrberg Blackout
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg Blackout
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -1350,12 +1359,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6c91118e483e48c577825b58@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270627T130000Z
-SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
-DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nHeimspiel 
- von DC Kirrberg KaDartstrophe
+SUMMARY:DC Thaler Eck – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nAuswärtss
+ piel von DC Kirrberg KaDartstrophe
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
