@@ -73,12 +73,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:ac69345d72ccef5717c533bc@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270124T140000Z
-SUMMARY:DC Thaler Eck – DC Kirrberg KaDartstrophe
-DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 7\nAuswärtssp
- iel von DC Kirrberg KaDartstrophe
+SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 7\nHeimspiel v
+ on DC Kirrberg KaDartstrophe
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -117,12 +118,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:7474e3e0895cb219f318b7ff@dckirrberg.de
-DTSTAMP:20260802T181854Z
-DTSTART:20270410T130000Z
+DTSTAMP:20270101T120000Z
+DTSTART:20270403T130000Z
 SUMMARY:Fear of the Darts 1 – DC Kirrberg KaDartstrophe
 DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 11\nAuswärtss
  piel von DC Kirrberg KaDartstrophe
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
@@ -150,12 +152,13 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:6c91118e483e48c577825b58@dckirrberg.de
-DTSTAMP:20260802T181854Z
+DTSTAMP:20270101T120000Z
 DTSTART:20270627T130000Z
-SUMMARY:DC Kirrberg KaDartstrophe – DC Thaler Eck
-DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nHeimspiel 
- von DC Kirrberg KaDartstrophe
+SUMMARY:DC Thaler Eck – DC Kirrberg KaDartstrophe
+DESCRIPTION:Saison 2026/2027\nLiga: 3. Saarliga 6\nSpieltag: 14\nAuswärtss
+ piel von DC Kirrberg KaDartstrophe
 CATEGORIES:Darts,DC Kirrberg,DC Kirrberg KaDartstrophe
+SEQUENCE:1
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
